@@ -1,0 +1,21 @@
+# Codex/cache state
+.pubmed-search/
+_codex_snapshots/
+tmp/
+cache/
+
+# MATLAB generated outputs
+*.mat
+*.fig
+*.asv
+
+# Large/local reference PDFs
+*.pdf
+docs/references/textbooks/*.pdf
+
+# OS/editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/

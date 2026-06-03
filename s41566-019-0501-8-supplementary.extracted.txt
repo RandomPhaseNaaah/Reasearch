@@ -1,0 +1,522 @@
+
+
+--- SUPP PAGE 1 ---
+Articles
+https:/ / doi.org/10.1038/s41566-019-0501-8
+Thermodynamic theory of highly multimoded 
+nonlinear optical systems
+Fan O. Wu   , Absar U. Hassan and Demetrios N. Christodoulides  *
+CREOL, The College of Optics and Photonics, University of Central Florida, Orlando, FL, USA. *e-mail: demetri@creol.ucf.edu
+SUPPLEMENTARY INFORMATION
+In the format provided by the authors and unedited.
+NATUre PHOTONiCs | www.nature.com/ naturephotonics
+
+
+--- SUPP PAGE 2 ---
+2 
+ 
+Supplementary Methods 
+Normalizations and conserved quantities in a discrete optical system 
+We here provide the normalizations carried out in a 1-D photonic lattice, as mentioned in the main text. In 
+such a structure, evolution of the complex amplitude 𝐴𝐴𝑚𝑚 of the optical field at the 𝑚𝑚𝑡𝑡ℎ site is governed by: 
+𝑖𝑖d𝐴𝐴𝑚𝑚
+d𝑍𝑍+ 𝛽𝛽𝑚𝑚𝐴𝐴𝑚𝑚+ 𝜅𝜅(𝐴𝐴𝑚𝑚+1 + 𝐴𝐴𝑚𝑚−1) + 𝑛𝑛2𝑘𝑘0|𝐴𝐴𝑚𝑚|2𝐴𝐴𝑚𝑚= 0, 
+where 𝛽𝛽𝑚𝑚 is the propagation constant of the corresponding site, 𝜅𝜅 is the  evanescent-wave coupling 
+coefficient between neighbouring sites, 𝑘𝑘0 is the wavenumber in vacuum and 𝑛𝑛2 represents the effective 
+nonlinear coefficient. 
+If we let 𝑧𝑧= 𝜅𝜅𝑍𝑍, 𝑎𝑎𝑚𝑚=
+𝐴𝐴𝑚𝑚
+𝜌𝜌𝑒𝑒−𝑖𝑖𝛽𝛽0𝑍𝑍 (𝛽𝛽0 represents an arbitrary propagation constant that can serve as a 
+reference, like for example the average value of all propagation constants) and divide both sides by 𝜌𝜌𝑒𝑒𝑖𝑖𝛽𝛽0𝑍𝑍, 
+we get, 
+𝑖𝑖d𝑎𝑎𝑚𝑚
+d𝑧𝑧+ (𝛽𝛽𝑚𝑚− 𝛽𝛽0)
+𝜅𝜅 𝑎𝑎𝑚𝑚+ 𝑎𝑎𝑚𝑚+1 + 𝑎𝑎𝑚𝑚−1 + 𝑛𝑛2𝑘𝑘0𝜌𝜌2
+𝜅𝜅|𝑎𝑎𝑚𝑚|2𝑎𝑎𝑚𝑚= 0. 
+Upon setting  Δ𝑚𝑚=
+(𝛽𝛽𝑚𝑚−𝛽𝛽0)
+𝜅𝜅 ∈ ℝ, and choosing a 𝜌𝜌 such that 𝛾𝛾=
+𝑛𝑛2𝑘𝑘0𝜌𝜌2
+𝜅𝜅 = 1 (if the value of 𝛾𝛾 is not 
+specified, it is assumed to be unity throughout the paper) , one obtains, 
+𝑖𝑖d𝑎𝑎𝑚𝑚
+d𝑧𝑧+ Δ𝑚𝑚𝑎𝑎𝑚𝑚+ 𝑎𝑎𝑚𝑚+1 + 𝑎𝑎𝑚𝑚−1 + |𝑎𝑎𝑚𝑚|2𝑎𝑎𝑚𝑚= 0. 
+The linear part of the above equation can be written in a more compact form as follows: 
+𝑖𝑖𝜕𝜕|Ψ⟩
+𝜕𝜕𝑧𝑧+ 𝐻𝐻�|Ψ⟩ = 0, 
+where |Ψ⟩ = (𝑎𝑎1, 𝑎𝑎2, … , 𝑎𝑎𝑀𝑀)𝑇𝑇 is the state vector and 𝐻𝐻� denotes the Hamiltonian matrix operator of the 
+system with eigenvalues 𝜀𝜀𝑖𝑖 and with corresponding orthonormal eigenvectors |ϕi⟩. 
+The full dynamical system Hamiltonian can be written as, 
+𝐻𝐻(𝑎𝑎𝑚𝑚, 𝑖𝑖𝑎𝑎𝑚𝑚∗ ) = � Δ𝑚𝑚|𝑎𝑎𝑚𝑚|2 + 𝑎𝑎𝑚𝑚𝑎𝑎𝑚𝑚+1
+∗ + 𝑎𝑎𝑚𝑚∗ 𝑎𝑎𝑚𝑚+1 + 1
+2 |𝑎𝑎𝑚𝑚|4
+𝑀𝑀
+𝑚𝑚=1
+, 
+which can be split into a linear and a nonlinear component, 
+𝐻𝐻𝐿𝐿= � Δ𝑚𝑚|𝑎𝑎𝑚𝑚|2 + 𝑎𝑎𝑚𝑚𝑎𝑎𝑚𝑚+1
+∗ + 𝑎𝑎𝑚𝑚∗ 𝑎𝑎𝑚𝑚+1
+𝑀𝑀
+𝑚𝑚=1
+, 
+𝐻𝐻𝑁𝑁𝐿𝐿= � 1
+2
+|𝑎𝑎𝑚𝑚|4
+𝑀𝑀
+𝑚𝑚=1
+. 
+The equation of motion can be obtained from the canonical equations of Hamilton: 
+
+
+--- SUPP PAGE 3 ---
+3 
+ 
+𝜕𝜕𝐻𝐻
+𝜕𝜕𝑎𝑎𝑚𝑚
+= 𝜕𝜕𝑖𝑖𝑎𝑎𝑚𝑚∗
+𝜕𝜕𝑧𝑧, 
+𝜕𝜕𝐻𝐻
+𝜕𝜕𝑖𝑖𝑎𝑎𝑚𝑚∗ = − 𝜕𝜕𝑎𝑎𝑚𝑚
+𝜕𝜕𝑧𝑧. 
+Using the equations above: 
+𝜕𝜕𝐻𝐻
+𝜕𝜕𝑎𝑎𝑚𝑚
+= Δ𝑚𝑚𝑎𝑎𝑚𝑚∗ + 𝑎𝑎𝑚𝑚+1
+∗ + 𝑎𝑎𝑚𝑚−1
+∗ + |𝑎𝑎𝑚𝑚|2𝑎𝑎𝑚𝑚∗ = 𝜕𝜕𝑖𝑖𝑎𝑎𝑚𝑚∗
+𝜕𝜕𝑧𝑧 , 
+𝜕𝜕𝐻𝐻
+𝜕𝜕𝑖𝑖𝑎𝑎𝑚𝑚∗ = −𝑖𝑖(Δ𝑚𝑚𝑎𝑎𝑚𝑚+ 𝑎𝑎𝑚𝑚+1 + 𝑎𝑎𝑚𝑚−1 + |𝑎𝑎𝑚𝑚|2𝑎𝑎𝑚𝑚) = − 𝜕𝜕𝑎𝑎𝑚𝑚
+𝜕𝜕𝑧𝑧 . 
+These two equations are equivalent to the aforementioned evolution equation.  The Hamiltonian is 
+conserved during evolution since it does not explicitly depend on z, i.e., 𝜕𝜕𝐻𝐻/𝜕𝜕𝑧𝑧= 0: 
+d𝐻𝐻(𝑎𝑎𝑚𝑚, 𝑖𝑖𝑎𝑎𝑚𝑚∗ )
+d𝑧𝑧 = 𝜕𝜕𝐻𝐻(𝑎𝑎𝑚𝑚, 𝑖𝑖𝑎𝑎𝑚𝑚∗ )
+𝜕𝜕𝑎𝑎𝑚𝑚
+𝜕𝜕𝑎𝑎𝑚𝑚
+𝜕𝜕𝑧𝑧+ 𝜕𝜕𝐻𝐻(𝑎𝑎𝑚𝑚, 𝑖𝑖𝑎𝑎𝑚𝑚∗ )
+𝜕𝜕𝑖𝑖𝑎𝑎𝑚𝑚∗
+𝜕𝜕𝑖𝑖𝑎𝑎𝑚𝑚∗
+𝜕𝜕𝑧𝑧+ 𝜕𝜕𝐻𝐻(𝑎𝑎𝑚𝑚, 𝑖𝑖𝑎𝑎𝑚𝑚∗ )
+𝜕𝜕𝑧𝑧 
+= 𝜕𝜕𝑖𝑖𝑎𝑎𝑚𝑚∗
+𝜕𝜕𝑧𝑧
+𝜕𝜕𝑎𝑎𝑚𝑚
+𝜕𝜕𝑧𝑧− 𝜕𝜕𝑎𝑎𝑚𝑚
+𝜕𝜕𝑧𝑧
+𝜕𝜕𝑖𝑖𝑎𝑎𝑚𝑚∗
+𝜕𝜕𝑧𝑧+ 𝜕𝜕𝐻𝐻(𝑎𝑎𝑚𝑚, 𝑖𝑖𝑎𝑎𝑚𝑚∗ )
+𝜕𝜕𝑧𝑧 
+= 𝜕𝜕𝐻𝐻(𝑎𝑎𝑚𝑚, 𝑖𝑖𝑎𝑎𝑚𝑚∗ )
+𝜕𝜕𝑧𝑧 = 0. 
+In addition, the same holds for the optical power, 𝒫𝒫= ∑ |𝑐𝑐𝑖𝑖|2𝑀𝑀
+𝑖𝑖=1 = ∑ |𝑎𝑎𝑚𝑚|2𝑀𝑀
+𝑚𝑚=1 , since 
+d𝒫𝒫
+d𝑧𝑧= � 𝑎𝑎𝑚𝑚∗ 𝜕𝜕𝑎𝑎𝑚𝑚
+𝜕𝜕𝑧𝑧+ 𝑎𝑎𝑚𝑚
+𝜕𝜕𝑎𝑎𝑚𝑚∗
+𝜕𝜕𝑧𝑧
+𝑀𝑀
+𝑖𝑖=1
+= 0. 
+In a Hermitian system, the linear part of the Hamiltonian can be written in a modal representation using the 
+fact that the eigenmodes are orthonormal, i.e.,  
+𝐻𝐻𝐿𝐿= ⟨Ψ|𝐻𝐻�|Ψ⟩ = � 𝑐𝑐𝑖𝑖
+∗⟨𝜙𝜙𝑖𝑖|
+𝑀𝑀
+𝑖𝑖
+𝐻𝐻�� 𝑐𝑐𝑘𝑘|𝜙𝜙𝑘𝑘⟩
+𝑀𝑀
+𝑘𝑘
+= � 𝜀𝜀𝑖𝑖|𝑐𝑐𝑖𝑖|2
+𝑀𝑀
+𝑖𝑖
+. 
+where 𝑐𝑐𝑖𝑖= ⟨𝜙𝜙𝑖𝑖|Ψ⟩ are the mode occupancies. Since 𝐻𝐻𝐿𝐿≃ 𝐻𝐻 is conserved, the internal energy (𝑈𝑈= −𝐻𝐻𝐿𝐿) 
+in an optical system can be uniquely determined in terms of the initially excited mode group |𝑐𝑐𝑖𝑖0|2 once the 
+input state vector |Ψ𝑖𝑖𝑛𝑛⟩ is specified, i.e.,  
+𝑈𝑈= −𝐻𝐻𝐿𝐿= −�Ψ𝑖𝑖𝑛𝑛�𝐻𝐻��Ψ𝑖𝑖𝑛𝑛�= − � 𝜀𝜀𝑖𝑖|𝑐𝑐𝑖𝑖0|2
+𝑀𝑀
+𝑖𝑖
+. 
+Optical field normalizations in a nonlinear optical fibre with an arbitrary index profile 
+In the paraxial regime, the evolution of the optical field 𝐸𝐸, confined in a refractive index potential 𝑛𝑛(𝑋𝑋, 𝑌𝑌), 
+follows a Schrödinger-type equation, 
+𝑖𝑖𝜕𝜕𝐸𝐸
+𝜕𝜕𝑍𝑍+ 1
+2𝑘𝑘
+𝜕𝜕2𝐸𝐸
+𝜕𝜕𝑋𝑋2 + 1
+2𝑘𝑘
+𝜕𝜕2𝐸𝐸
+𝜕𝜕𝑌𝑌2 + 𝑛𝑛(𝑋𝑋, 𝑌𝑌)𝐸𝐸+ 𝑛𝑛2𝑘𝑘0|𝐸𝐸|2𝐸𝐸= 0,  
+
+
+--- SUPP PAGE 4 ---
+4 
+ 
+where 𝑘𝑘= 𝑘𝑘0𝑛𝑛0 is the wavenumber  and 𝑛𝑛2 is the nonlinear coefficient . By using  𝑍𝑍= 2𝑘𝑘0𝑛𝑛0𝑥𝑥0
+2𝑧𝑧, 𝑋𝑋=
+𝑥𝑥𝑥𝑥0, 𝑌𝑌= 𝑦𝑦𝑥𝑥0, 𝐸𝐸= 𝜌𝜌𝜌𝜌𝑒𝑒𝑖𝑖𝑘𝑘0𝑛𝑛𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑍𝑍 ( 𝑛𝑛𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐 is the refractive index of the fiber cladding) and 𝜌𝜌= 1/
+�2𝑘𝑘0
+2𝑛𝑛0𝑥𝑥0
+2𝑛𝑛2, where 𝑥𝑥0 is an arbitrary length scale for normalization, we obtain 
+𝑖𝑖𝜕𝜕𝜌𝜌
+𝜕𝜕𝑧𝑧+ 𝜕𝜕2𝜌𝜌
+𝜕𝜕𝑥𝑥2 + 𝜕𝜕2𝜌𝜌
+𝜕𝜕𝑦𝑦2 + 𝑉𝑉(𝑥𝑥, 𝑦𝑦)𝜌𝜌+ |𝜌𝜌|2𝜌𝜌= 0, 
+where 𝑉𝑉(𝑥𝑥, 𝑦𝑦) = 2𝑘𝑘0
+2𝑛𝑛0𝑥𝑥0
+2[𝑛𝑛(𝑥𝑥, 𝑦𝑦) − 𝑛𝑛𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐] . Under linear condition s (weak nonlinearity) , the above 
+equation can be written as 
+𝑖𝑖𝜕𝜕𝜌𝜌
+𝜕𝜕𝑧𝑧+ ∇⊥
+2 𝜌𝜌+ 𝑉𝑉(𝑥𝑥, 𝑦𝑦)𝜌𝜌= 0. 
+The eigenstates (modes) Φ = 𝜙𝜙𝑖𝑖𝑒𝑒𝑖𝑖𝜀𝜀𝑖𝑖𝑧𝑧 can be found from 
+−𝜀𝜀𝑖𝑖𝜙𝜙𝑖𝑖+ ∇⊥
+2
+𝜙𝜙𝑖𝑖+ 𝑉𝑉(𝑥𝑥, 𝑦𝑦)𝜙𝜙𝑖𝑖= 0  − (𝑆𝑆1) 
+(𝑆𝑆1) × 𝜙𝜙𝑘𝑘
+∗ : 
+−𝜀𝜀𝑖𝑖𝜙𝜙𝑖𝑖𝜙𝜙𝑘𝑘
+∗ + 𝜙𝜙𝑘𝑘
+∗ ∇⊥
+2 𝜙𝜙𝑖𝑖+ 𝑉𝑉(𝑥𝑥, 𝑦𝑦)𝜙𝜙𝑖𝑖𝜙𝜙𝑘𝑘
+∗ = 0  − (𝑆𝑆2) 
+If we now integrate Eq. (𝑆𝑆2) over transverse coordinates, 
+� (−𝜀𝜀𝑖𝑖𝜙𝜙𝑖𝑖𝜙𝜙𝑘𝑘
+∗ + 𝜙𝜙𝑘𝑘
+∗ ∇⊥
+2
+𝜙𝜙𝑖𝑖+ 𝑉𝑉(𝑥𝑥, 𝑦𝑦)𝜙𝜙𝑖𝑖𝜙𝜙𝑘𝑘
+∗ )𝑑𝑑𝑥𝑥𝑑𝑑𝑦𝑦
++∞
+−∞
+= 0 
+� 𝜙𝜙𝑘𝑘
+∗ ∇⊥
+2
+𝜙𝜙𝑖𝑖𝑑𝑑𝑥𝑥𝑑𝑑𝑦𝑦
++∞
+−∞
++ � 𝑉𝑉(𝑥𝑥, 𝑦𝑦)𝜙𝜙𝑖𝑖𝜙𝜙𝑘𝑘
+∗ 𝑑𝑑𝑥𝑥𝑑𝑑𝑦𝑦
++∞
+−∞
+= � 𝜀𝜀𝑖𝑖𝜙𝜙𝑖𝑖𝜙𝜙𝑘𝑘
+∗ 𝑑𝑑𝑥𝑥𝑑𝑑𝑦𝑦 
++∞
+−∞
+− (𝑆𝑆3) 
+The integral of the first term can be simplified using: 
+� 𝜙𝜙𝑘𝑘
+∗ ∇⊥
+2 𝜙𝜙𝑖𝑖𝑑𝑑𝑥𝑥𝑑𝑑𝑦𝑦
++∞
+−∞
+= � 𝜙𝜙𝑘𝑘
+∗ 𝜕𝜕2𝜙𝜙𝑖𝑖
+𝜕𝜕𝑥𝑥2 𝑑𝑑𝑥𝑥𝑑𝑑𝑦𝑦
++∞
+−∞
++ � 𝜙𝜙𝑘𝑘
+∗ 𝜕𝜕2𝜙𝜙𝑖𝑖
+𝜕𝜕𝑦𝑦2 𝑑𝑑𝑦𝑦𝑑𝑑𝑥𝑥
++∞
+−∞
+ 
+= � �𝜙𝜙𝑘𝑘
+∗ 𝜕𝜕𝜙𝜙𝑖𝑖
+𝜕𝜕𝑥𝑥�
+−∞
++∞
+− � 𝜕𝜕𝜙𝜙𝑘𝑘
+∗
+𝜕𝜕𝑥𝑥
+𝜕𝜕𝜙𝜙𝑖𝑖
+𝜕𝜕𝑥𝑥𝑑𝑑𝑥𝑥
++∞
+−∞
+� 𝑑𝑑𝑦𝑦+
++∞
+−∞
+� �𝜙𝜙𝑘𝑘
+∗ 𝜕𝜕𝜙𝜙𝑖𝑖
+𝜕𝜕𝑦𝑦�
+−∞
++∞
+− � 𝜕𝜕𝜙𝜙𝑘𝑘
+∗
+𝜕𝜕𝑦𝑦
+𝜕𝜕𝜙𝜙𝑖𝑖
+𝜕𝜕𝑦𝑦𝑑𝑑𝑦𝑦
++∞
+−∞
+� 𝑑𝑑𝑥𝑥
++∞
+−∞
+, 
+since the eigenfunctions are bound states, i.e., 𝜙𝜙𝑘𝑘
+∗ (+∞, −∞) = 0, hence, 
+� 𝜙𝜙𝑘𝑘
+∗ ∇⊥
+2
+𝜙𝜙𝑖𝑖𝑑𝑑𝑥𝑥𝑑𝑑𝑦𝑦
++∞
+−∞
+= − � �𝜕𝜕𝜙𝜙𝑘𝑘
+∗
+𝜕𝜕𝑥𝑥
+𝜕𝜕𝜙𝜙𝑖𝑖
+𝜕𝜕𝑥𝑥+ 𝜕𝜕𝜙𝜙𝑘𝑘
+∗
+𝜕𝜕𝑦𝑦
+𝜕𝜕𝜙𝜙𝑖𝑖
+𝜕𝜕𝑦𝑦�𝑑𝑑𝑥𝑥𝑑𝑑𝑦𝑦
++∞
+−∞
+  − (𝑆𝑆4) 
+Using∬ 𝜙𝜙𝑖𝑖𝜙𝜙𝑘𝑘
+∗ 𝑑𝑑𝑥𝑥𝑑𝑑𝑦𝑦 
++∞
+−∞ = 𝛿𝛿𝑖𝑖𝑘𝑘 where 𝛿𝛿𝑖𝑖𝑘𝑘 is the Kronecker delta function, we obtain after substituting  Eq. 
+(𝑆𝑆4) into Eq. (𝑆𝑆3): 
+� �− 𝜕𝜕𝜙𝜙𝑘𝑘
+∗
+𝜕𝜕𝑥𝑥
+𝜕𝜕𝜙𝜙𝑖𝑖
+𝜕𝜕𝑥𝑥− 𝜕𝜕𝜙𝜙𝑘𝑘
+∗
+𝜕𝜕𝑦𝑦
+𝜕𝜕𝜙𝜙𝑖𝑖
+𝜕𝜕𝑦𝑦+ 𝑉𝑉(𝑥𝑥, 𝑦𝑦)𝜙𝜙𝑖𝑖𝜙𝜙𝑘𝑘
+∗ �𝑑𝑑𝑥𝑥𝑑𝑑𝑦𝑦
++∞
+−∞
+= �𝜀𝜀𝑖𝑖 (𝑖𝑖= 𝑘𝑘)
+0  (𝑖𝑖≠ 𝑘𝑘)     − (𝑆𝑆5) 
+An arbitrary optical field 𝜌𝜌 can, in general, be written as a superposition of eigenstates in the system 
+
+
+--- SUPP PAGE 5 ---
+5 
+ 
+𝜌𝜌(𝑥𝑥, 𝑦𝑦, 𝑧𝑧) = � 𝑐𝑐𝑖𝑖𝜙𝜙𝑖𝑖(𝑥𝑥, 𝑦𝑦)
+𝑀𝑀
+𝑖𝑖=1
+𝑒𝑒𝑖𝑖𝜀𝜀𝑖𝑖𝑧𝑧   − (𝑆𝑆6) 
+The averaged value of energy in such a continuous system, as opposed to the discrete case discussed before, 
+can be written as 
+〈𝐻𝐻〉 = � (−|𝜌𝜌𝑥𝑥|2 − �𝜌𝜌𝑦𝑦�
+2
++ 𝑉𝑉(𝑥𝑥, 𝑦𝑦)|𝜌𝜌|2)𝑑𝑑𝑥𝑥𝑑𝑑𝑦𝑦
++∞
+−∞
+  − (𝑆𝑆7) 
+Upon substituting Eq. (𝑆𝑆6) into Eq. (𝑆𝑆7), one finds, 
+〈𝐻𝐻〉 = � � �−|𝑐𝑐𝑖𝑖|2 �𝜕𝜕𝜙𝜙𝑖𝑖
+𝜕𝜕𝑥𝑥�
+2
+− |𝑐𝑐𝑖𝑖|2 �𝜕𝜕𝜙𝜙𝑖𝑖
+𝜕𝜕𝑦𝑦�
+2
++ 𝑉𝑉(𝑥𝑥, 𝑦𝑦)|𝑐𝑐𝑖𝑖|2|𝜙𝜙𝑖𝑖|2�𝑑𝑑𝑥𝑥𝑑𝑑𝑦𝑦
++∞
+−∞
+𝑀𝑀
+𝑖𝑖=1
+ 
++ � � 𝑐𝑐𝑖𝑖𝑐𝑐𝑘𝑘
+∗ 𝑒𝑒𝑖𝑖(𝜀𝜀𝑖𝑖−𝜀𝜀𝑘𝑘)𝑧𝑧� �− 𝜕𝜕𝜙𝜙𝑘𝑘
+∗
+𝜕𝜕𝑥𝑥
+𝜕𝜕𝜙𝜙𝑖𝑖
+𝜕𝜕𝑥𝑥− 𝜕𝜕𝜙𝜙𝑘𝑘
+∗
+𝜕𝜕𝑦𝑦
+𝜕𝜕𝜙𝜙𝑖𝑖
+𝜕𝜕𝑦𝑦+ 𝑉𝑉(𝑥𝑥, 𝑦𝑦)𝜙𝜙𝑖𝑖𝜙𝜙𝑘𝑘
+∗ �𝑑𝑑𝑥𝑥𝑑𝑑𝑦𝑦
++∞
+−∞
+𝑀𝑀
+𝑘𝑘=1,𝑘𝑘≠𝑖𝑖
+𝑀𝑀
+𝑖𝑖=1
+. 
+Hence, according to Eq. (𝑆𝑆5), 
+𝑈𝑈= −〈𝐻𝐻〉 = � −𝜀𝜀𝑖𝑖|𝑐𝑐𝑖𝑖|2
+𝑀𝑀
+𝑖𝑖=1
+ 
+Lieb lattice: Governing equations  
+The discrete coupled nonlinear Schrödinger  equations describing the evolution of the normalized optical 
+field at sites 𝑎𝑎, 𝑏𝑏 𝑎𝑎𝑛𝑛𝑑𝑑 𝑐𝑐 (Supplementary Fig. 1) in the Lieb lattice shown in Figs. 1c-d of the main text are 
+given by 
+𝑖𝑖d𝑎𝑎𝑚𝑚,𝑛𝑛
+d𝑧𝑧+ 𝜅𝜅1�𝑏𝑏𝑚𝑚,𝑛𝑛+ 𝑏𝑏𝑚𝑚.𝑛𝑛+1�= 0 
+𝑖𝑖d𝑏𝑏𝑚𝑚,𝑛𝑛
+d𝑧𝑧+ 𝜅𝜅1�𝑎𝑎𝑚𝑚,𝑛𝑛+ 𝑎𝑎𝑚𝑚−1,𝑛𝑛�+ 𝜅𝜅2�𝑐𝑐𝑚𝑚−1,𝑛𝑛+ 𝑐𝑐𝑚𝑚,𝑛𝑛�= 0 
+𝑖𝑖d𝑐𝑐𝑚𝑚,𝑛𝑛
+d𝑧𝑧+ 𝜅𝜅2�𝑏𝑏𝑚𝑚,𝑛𝑛+ 𝑏𝑏𝑚𝑚+1,𝑛𝑛�= 0 
+where 𝑚𝑚, 𝑛𝑛 denote the unit cell number s, 𝜅𝜅1  and 𝜅𝜅2  are the vertical and horizontal nearest -neighbour 
+coupling coefficients, respectively. 
+3D array of optical cavities: governing equation  
+The evolution of the normalized optical field 𝑎𝑎𝑐𝑐.𝑚𝑚.𝑛𝑛 in coupled resonator optical waveguides (CROWs) 
+having a cubic unit cell (Fig. 1e-f) are described by 
+𝑖𝑖d𝑎𝑎𝑐𝑐,𝑚𝑚,𝑛𝑛
+d𝑡𝑡+ 𝜅𝜅1�𝑎𝑎𝑐𝑐−1,𝑚𝑚,𝑛𝑛+ 𝑎𝑎𝑐𝑐+1,𝑚𝑚,𝑛𝑛+ 𝑎𝑎𝑐𝑐,𝑚𝑚−1,𝑛𝑛+ 𝑎𝑎𝑐𝑐,𝑚𝑚+1,𝑛𝑛+ 𝑎𝑎𝑐𝑐,𝑚𝑚,𝑛𝑛−1 + 𝑎𝑎𝑐𝑐,𝑚𝑚,𝑛𝑛+1�
++ 𝜅𝜅2�𝑎𝑎𝑐𝑐−1,𝑚𝑚−1,𝑛𝑛+ 𝑎𝑎𝑐𝑐−1,𝑚𝑚+1,𝑛𝑛+ 𝑎𝑎𝑐𝑐+1,𝑚𝑚−1,𝑛𝑛+ 𝑎𝑎𝑐𝑐+1,𝑚𝑚+1,𝑛𝑛+ 𝑎𝑎𝑐𝑐−1,𝑚𝑚,𝑛𝑛−1 + 𝑎𝑎𝑐𝑐−1,𝑚𝑚,𝑛𝑛+1
++ 𝑎𝑎𝑐𝑐+1,𝑚𝑚,𝑛𝑛−1 + 𝑎𝑎𝑐𝑐+1,𝑚𝑚,𝑛𝑛+1 + 𝑎𝑎𝑐𝑐,𝑚𝑚−1,𝑛𝑛−1 + 𝑎𝑎𝑐𝑐,𝑚𝑚−1,𝑛𝑛+1 + 𝑎𝑎𝑐𝑐,𝑚𝑚+1,𝑛𝑛−1 + 𝑎𝑎𝑐𝑐,𝑚𝑚+1,𝑛𝑛+1�
++ �𝑎𝑎𝑐𝑐,𝑚𝑚,𝑛𝑛�
+2
+𝑎𝑎𝑐𝑐,𝑚𝑚,𝑛𝑛= 0 
+
+
+--- SUPP PAGE 6 ---
+6 
+ 
+where 𝑙𝑙, 𝑚𝑚, 𝑛𝑛 denote the site numbers along the 𝑥𝑥, 𝑦𝑦, 𝑧𝑧 coordinates, 𝜅𝜅1 and 𝜅𝜅2 are the coupling coefficients 
+between cavities along the edges and along the diagonals in each unit cell, respectively. The last term in the 
+equation represents the Kerr nonlinearity. 
+ 
+Supplementary Fig. 1 | Geometric structure of Lieb lattice.  Each unit cell in the Lieb lattice (dashed 
+line) contains three sites, indicated by red, green and blue. When only the vertical and horizontal nearest 
+neighbour couplings are taken into account, the Lieb lattice contains a highly degenerate flat band at t he 
+centre of the eigen-spectrum.  
+Governing equation for the two-species canonical-like and grand canonical-like ensembles 
+Following the same normalizations as indicated earlier, the discrete coupled nonlinear Schrödinger 
+equations describing the evolution of the normalized optical field for two orthogonal polarizations 𝑎𝑎 and 𝑏𝑏 
+in an optical lattice are given by 
+𝑖𝑖d𝑎𝑎𝑚𝑚
+d𝑧𝑧+ 𝑛𝑛𝑚𝑚𝑐𝑐𝑎𝑎𝑚𝑚+ � 𝜅𝜅𝑚𝑚𝑛𝑛𝑐𝑐𝑎𝑎𝑛𝑛
+𝑀𝑀
+𝑛𝑛=1,𝑛𝑛≠𝑚𝑚
++ 𝐴𝐴|𝑎𝑎𝑚𝑚|2𝑎𝑎𝑚𝑚+ 𝐵𝐵|𝑏𝑏𝑚𝑚|2𝑎𝑎𝑚𝑚+ 𝐶𝐶(𝑏𝑏𝑚𝑚)2𝑎𝑎𝑚𝑚∗ = 0    − (𝑆𝑆8) 
+𝑖𝑖d𝑏𝑏𝑚𝑚
+d𝑧𝑧+ 𝑛𝑛𝑚𝑚𝑏𝑏𝑏𝑏𝑚𝑚+ � 𝜅𝜅𝑚𝑚𝑛𝑛𝑏𝑏𝑏𝑏𝑛𝑛
+𝑀𝑀
+𝑛𝑛=1,𝑛𝑛≠𝑚𝑚
++ 𝐴𝐴|𝑏𝑏𝑚𝑚|2𝑏𝑏𝑚𝑚+ 𝐵𝐵|𝑎𝑎𝑚𝑚|2𝑏𝑏𝑚𝑚+ 𝐶𝐶(𝑎𝑎𝑚𝑚)2𝑏𝑏𝑚𝑚∗ = 0    − (𝑆𝑆9) 
+where 𝑚𝑚 denotes the site number, 𝜅𝜅𝑚𝑚𝑛𝑛
+𝑐𝑐(𝑏𝑏) are the coupling coefficients between site 𝑚𝑚 and site 𝑛𝑛, and the last 
+three terms correspond to self-phase modulation, cross -phase modulation and four -wave mixing effects 
+associated with the  nonlinear coefficients 𝐴𝐴, 𝐵𝐵 and 𝐶𝐶, respectively. The Hamiltonian for this coupled 
+system is conserved and can be written as:  
+𝐻𝐻= � � �𝜅𝜅𝑚𝑚𝑛𝑛𝑐𝑐𝑎𝑎𝑚𝑚∗ 𝑎𝑎𝑛𝑛+ 𝜅𝜅𝑚𝑚𝑛𝑛𝑏𝑏𝑏𝑏𝑚𝑚∗ 𝑏𝑏𝑛𝑛�
+𝑀𝑀
+𝑛𝑛≠𝑚𝑚
+𝑀𝑀
+𝑚𝑚
++ � �𝑛𝑛𝑚𝑚𝑐𝑐|𝑎𝑎𝑚𝑚|2 + 𝑛𝑛𝑚𝑚𝑏𝑏|𝑏𝑏𝑚𝑚|2�
+𝑀𝑀
+𝑚𝑚
++ � 1
+2 𝐴𝐴(|𝑎𝑎𝑚𝑚|4 + |𝑏𝑏𝑚𝑚|4) + 𝐵𝐵|𝑎𝑎𝑚𝑚|2|𝑏𝑏𝑚𝑚|2 + 1
+2
+𝐶𝐶�𝑎𝑎𝑚𝑚∗ 2𝑏𝑏𝑚𝑚 2 + 𝑎𝑎𝑚𝑚 2𝑏𝑏𝑚𝑚∗ 2�
+𝑀𝑀
+𝑚𝑚
+ 
+
+
+
+--- SUPP PAGE 7 ---
+7 
+ 
+The coefficients 𝐴𝐴, 𝐵𝐵 and 𝐶𝐶 are determined by the optical structure and the polari zation basis  under 
+consideration. In a canonical-like ensemble based on circular polarization in silica (Fig. 2), 𝐴𝐴= 1, 𝐵𝐵=
+2, 𝐶𝐶= 0, while in Fig. 3 of the main text , for linear polarizations , 𝐴𝐴= 1, 𝐵𝐵= 2/3, 𝐶𝐶= 0. In both cases, 
+the four-wave mixing term is negligible (𝐶𝐶= 0), and one can easily infer that the optical powers in the two 
+species 𝒫𝒫𝑐𝑐 and 𝒫𝒫𝑏𝑏 are individually conserved, as is required in a canonical-like ensemble. However, for the 
+grand canonical-like case, as in Fig. 4, 𝐴𝐴= 1, 𝐵𝐵= 2/3, 𝐶𝐶= 1/3.  
+Lattice design for a canonical-like setting 
+We here present an optical lattice design that can act as a canonical-like ensemble (Supplementary Fig 2), 
+and where the field evolution is governed by Eqs. (S8) and (S9) when 𝐴𝐴= 1, 𝐵𝐵= 2/3, 𝐶𝐶= 0.   
+ 
+Supplementary Fig. 2 | Possible design for implementing a canonical-like setting. The design contains 
+three groups of polarization maintaining sites, based on their different geometries. The 𝑥𝑥� and 𝑦𝑦� 
+polarizations are confined within the left (blue) and right (red) sides respectively but are allowed to overlap 
+only in the thermal layer (purple) in between. The propagation constants for these two polarizations have 
+been selectively tuned in order to achieve this. For example, for the 𝑥𝑥� polarization, there is a negligible 
+(propagation constant-) detuning between the blue and purple sites but a huge detuning between the right 
+two groups, i.e., the purple and red sites. On the other hand, for the 𝑦𝑦� polarization, there is a negligible 
+detuning between the red and purple sites but a huge detuning between the left two groups. Therefore, the 
+𝑥𝑥� polarization can travel freely in the left two groups without coupling into the right group (see the yellow 
+line beneath the figure). Similarly, the 𝑦𝑦� polarization stays confined in the right two groups (see the black 
+curve beneath the figure). Moreover, to prevent any four-wave mixing mediated power exchange between 
+these two polarizations ( 𝐶𝐶= 0), each individual site is designed (elliptically) such that there exists a 
+substantial detuning between the 𝑥𝑥� and 𝑦𝑦� polarizations. In such a canonical-like multimoded optical setting, 
+the left and right groups act as the two subsystems while the middle group plays the role of a thermal 
+interaction layer.  
+ 
+
+
+
+--- SUPP PAGE 8 ---
+8 
+ 
+Lattice design for a grand canonical-like setting 
+The design that can be treated as a grand canonical-like ensemble, and where the field evolution is governed 
+by Eqs. (S8) and (S9) when 𝐴𝐴= 1, 𝐵𝐵= 2/3, 𝐶𝐶= 1/3 is present in Supplementary Fig. 3. 
+ 
+Supplementary Fig. 3 | Possible design for implementing a grand canonical -like setting. The design 
+contains two groups of polarization maintaining sites on the sides, and a group of circular waveguides in 
+the middle acting as the interaction layer. Similar to the canonical ca se, the 𝑥𝑥� and 𝑦𝑦� polarizations are 
+confined within the left (blue) and right (red) sides respectively and are allowed to overlap only in the 
+thermal layer (purple) in between. However, in this case, the interaction layer does not provide enough 
+birefringence to prevent the nonlinear four-wave mixing effect, i.e., 𝐶𝐶≠ 0. Therefore, optical power in the 
+𝑥𝑥� polarization can be converted into 𝑦𝑦� polarization via four-wave mixing and hence can be transferred to 
+the right side. In the same vein, power in the 𝑦𝑦�-polarized optical field can flow to the left side. Hence, such 
+a design can be treated as a grand canonical-like ensemble. 
+More information pertaining to figure captions  
+Figure 1b: The blue dots in Fig. 1b  were obtained from numerical simulation after 30 m of propagation, 
+when the parabolic-index fibre in Fig. 1a is excited with 180 kW at a wavelength of 532 nm. We note that 
+in an actual experiment, thermalization can be attained at much smaller distances because of fibre 
+perturbations that further promote ergodicity46.  
+Figure 1 d: Simulation results were obtained using 300 modes after a propagation distance of ~104 
+coupling lengths. 
+Figure 1f: Simulation results were obtained after ~104 normalized coupling cycles . In this system, all 
+resonators are cross-linked in a tight-binding model. Note that in temporally evolving cavities, the spectrum 
+is reversed since higher-order modes have lower eigenfrequencies. 
+ 
+ 
+
+
+
+--- SUPP PAGE 9 ---
+9 
+ 
+Extended Supplementary Figures 
+ 
+Supplementary Fig. 4 | Clustering energy levels into groups. The eigen-energy spectrum is determined 
+by the optical system under consideration. On the other hand, the way of grouping the states in each cell 
+with an associated degeneracy 𝑔𝑔𝑖𝑖, does not affect the final equilibrium distribution. 
+ 
+ 
+  
+Supplementary Fig. 5 | Different ways of enlarging the optical volume 𝑴𝑴. a, Doubling the number of 
+sites 𝑀𝑀 in a self-similar way so as the profile of the density of states remains invariant. b, Doubling 𝑀𝑀 in a 
+way that does not respect self-similarity – the new material is now analogous to an alloy.  
+
+
+
+--- SUPP PAGE 10 ---
+10 
+ 
+ 
+Supplementary Fig. 6 | Graphically predicting the equilib rium temperature of a canonical -like 
+ensemble. a, 𝑈𝑈𝑅𝑅(𝑇𝑇) and 𝑈𝑈𝐿𝐿(𝑇𝑇) represent the energy -temperature curves associated with right -hand and 
+left-hand circular polarizations, respectively, in Fig. 2 of the main text. The intersection of the two curves, 
+𝑈𝑈𝑅𝑅(𝑇𝑇) and 𝑈𝑈0 − 𝑈𝑈𝐿𝐿(𝑇𝑇) provides the equilibrium temperature 𝑇𝑇= 1.12 of such a canonical-like ensemble. 
+b, Similarly, the temperature is predicted for the combined system in Fig. 3, consisting of a square lattice 
+excited with 𝑥𝑥�-polarized light and a graphene lattice excited with 𝑦𝑦�-polarized light. 
+ 
+ 
+ 
+Supplementary Fig. 7 | Coupling profile for the C/E cycles.  The variation of the coupling factor 𝜆𝜆 for 
+the middle array is shown as a function of propagation distance. Each of the four processes ( I-IV) take 
+place over a normalized propagation distance of 105. In I and III, the coupling factor 𝜆𝜆 is varied as an error 
+function, and the temperature 𝑇𝑇 and entropy 𝑆𝑆 are found by averaging over the interval 2 × 104 at the 
+locations denoted by 1 − 5 (that also correspond to Fig. 5c).   

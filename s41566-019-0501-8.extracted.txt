@@ -1,0 +1,1807 @@
+
+
+--- PAGE 1 ---
+Articles
+https:/ / doi.org/10.1038/s41566-019-0501-8
+CREOL, The College of Optics and Photonics, University of Central Florida, Orlando, FL, USA. *e-mail: demetri@creol.ucf.edu
+R
+ecent years have witnessed a strong comeback of multimode 
+fibre technologies, largely in anticipation of high-speed com-
+munication systems that benefit from space division multi -
+plexing1–6. These activities have, in turn, incited a renewed attention 
+in the nonlinear properties of such many-mode structures7–9 aimed 
+at establishing new platforms for high-power fibre-based light 
+sources
+10. During the course of this effort, a number of intriguing 
+processes have been observed that have no counterpart whatso -
+ever in single-mode settings. These include, for example, geometric 
+parametric instabilities
+11–14, spatiotemporal mode-locking 10, effi -
+cient supercontinuum generation 12,15, and the formation of mul -
+timode solitons along with a novel class of Cherenkov dispersive 
+wave lines
+16,17, to mention a few. In the same vein, in three inde -
+pendent studies, a peculiar effect was found to take place in such 
+nonlinear multimode environments whereby the optical power 
+gradually flowed towards the lowest group of modes
+12,18,19. This 
+beam self-cleanup mechanism, which so far remains poorly under-
+stood, seems to result from the conservative component of the Kerr 
+nonlinearity, while having no ties to any stimulated Raman and/or 
+Brillouin effects. Even though one can in principle address this per
+-
+plexing behaviour by resorting to global or multimode-nonlinear 
+wave solvers
+20, it is still impossible to either predict or decipher 
+the convoluted response of such heavily multimoded systems. For 
+example, just setting up a multimode propagation code for indi
+-
+vidually tracking M modes will first require a computation of M 
+different dispersion curves, M self-phase modulation coefficients, 
+and asymptotically M
+2 cross-phase modulation constants and M 4 
+four-wave mixing products 7,21—something that is virtually unat -
+tainable, especially in systems involving thousands of modes. More 
+importantly, such approaches lend no insight as to how this energy 
+exchange between modes transpires or how it can be harnessed to 
+one’s advantage. Clearly of interest will be to develop an appropriate 
+formalism capable of providing the laws that dictate the collective 
+dynamics of such optical multimoded nonlinear configurations. To 
+some extent, this calls for a theory akin to that of thermodynamics 
+or statistical mechanics that are known to serve as powerful tools in 
+understanding the macroscopic properties of various phases of mat
+-
+ter22,23. More striking is the fact that such descriptions can capture  
+the physics of these many-body systems (even when involving 
+Avogadro-like numbers), often without delving into the underly
+-
+ing nature of particle–particle interactions. In this regard, non-
+equilibrium kinetic formulations based on optical wave turbulence 
+theories have been put forward to understand such behaviours in a 
+number of settings
+24,25. Y et, an equilibrium thermodynamic theory 
+capable of describing such process in heavily nonlinear multimode 
+optical structures is still lacking.
+Here, we show that under thermal equilibrium conditions, the 
+nonlinear evolution dynamics in conservative optical arrange -
+ments with a large but finite number of modes can be rigorously 
+described through a comprehensive thermodynamic formulation. 
+These systems come with their own laws. The results derived here 
+are universal in the sense that they apply to both continuous and 
+discrete systems that evolve in either space or time—irrespective 
+of the specific type of nonlinearity involved. During the process 
+of thermalization, the total entropy always increases in such a way 
+that the ‘internal energy’ flows from a hotter to a colder subsystem 
+while any exchange of optical power is driven by the difference in 
+chemical potentials. In this respect, we derive a new set of equa
+-
+tions of state and we cast the fundamental thermodynamic equa -
+tion of entropy in terms of the extensive variables associated with 
+the internal energy, number of modes and optical power. Once the 
+eigenspectrum of a specific system is known, one can then uniquely 
+predict its equilibrium state from these three conserved quanti
+-
+ties. In addition, the invariants governing isentropic compressions 
+or expansions are presented. Finally, we discuss the possibility for 
+negative temperatures—an equilibrium regime that happens to be 
+completely opposite to that of beam self-cleaning.
+Theoretical formulation
+To illustrate our approach, let us consider an arbitrary nonlinear mul-
+timode optical waveguide supporting a finite number of M bound 
+states—all propagating along the axial direction z. In general, this 
+configuration can be continuous in nature
+21, with an elevated refrac-
+tive index profile n(x, y), or discrete, like, for example a multicore 
+optical fibre or waveguide array26,27. Each mode i is associated with a 
+particular propagation constant and an orthonormal eigenfunction 
+Thermodynamic theory of highly multimoded 
+nonlinear optical systems
+Fan O. Wu   , Absar U. Hassan and Demetrios N. Christodoulides  *
+Lately, there has been a resurgence of interest in nonlinear multimode optical systems. The sheer complexity emerging from 
+the presence of a multitude of nonlinearly interacting modes has led not only to new opportunities in observing a host of novel 
+optical effects but also to new theoretical challenges in understanding their collective dynamics. Here, we present a consistent 
+thermodynamical framework capable of describing in a universal fashion the exceedingly intricate behaviour of such photonic 
+configurations. In this respect, we derive new equations of state and show that both the ‘internal energy’ and optical power 
+always flow in accord to the second law of thermodynamics. The laws governing isentropic processes are derived and the pros-
+pect for realizing Carnot-like cycles is presented. In addition to shedding light on fundamental issues, our work may pave the 
+way towards a new generation of high-power multimode optical structures and could have ramifications in other disciplines, 
+such as Bose–Einstein condensates and optomechanics.
+NATUre PHOTONiCs | VOL 13 | NOVEMBER 2019 | 776–782 | www.nature.com/ naturephotonics776
+
+
+--- PAGE 2 ---
+ArticlesNaTurE PHoToNICs
+|ψi〉 as obtained from the pertinent eigenvalue problem. The dis -
+tribution of the normalized propagation eigenvalues ε i constitutes 
+the eigenspectrum of the system (see Supplementary Information 
+for all normalizations used in this work). In all occasions, the opti -
+cal power P propagating in this system is conserved—as expected 
+under continuous-wave or broad pulse excitation conditions 12,18,19. 
+An additional invariant is the system’s Hamiltonian, which com -
+prises linear and nonlinear components, that is, H = HL + HNL (see 
+Supplementary Information). As in recent experiments, we will 
+assume that the power levels in this nonlinear multimode arrange
+-
+ment are relatively low and hence the Hamiltonian is heavily domi-
+nated by the linear contribution, H ≃ HL. As we will see, the role of 
+nonlinearity is to allow for a random power exchange among the 
+various modes. To some extent, this is analogous to a ‘diluted gas 
+of particles’ whose internal energy is dominated by its kinetic part 
+while the corresponding intermolecular potential energy can be 
+neglected—even though it is responsible for thermalization through 
+particle collisions
+22.
+At this point, the conserved internal energy U of this opti -
+cal multimode system is defined as U = −HL, where the expec -
+tation value of the linear Hamiltonian operator is given by 
+/uni03A8/uni0124/uni03A8/uni03B5=/uni2223/uni2223=/uni2211/uni2223/uni2223=Hc i
+M
+iiLL 1
+2 with /uni0124L being the Hamiltonian 
+operator describing the linear evolution of the state vector |Ψ〉 
+via 
+/uni03A8/uni0124/uni03A8/uni2223/uni2215=− /uni2223i zdd L  (Supplementary Information). In this lat -
+ter expression, |c i|2 represent modal occupancy coefficients and 
+are related to the total power via P = /uni2211/uni2223/uni2223= ci
+M
+i1
+2. Note that the two 
+independent variables U and P are completely determined by initial 
+excitation conditions, that is, P = /uni2211/uni2223/uni2223= ci
+M
+i1 0
+2 and /uni03B5=− /uni2211/uni2223/uni2223=U ci
+M
+ii1 0
+2 
+where ci0 = 〈ψi|Ψ 0〉 stands for the complex coefficients resulting 
+from the projection of the input field /uni03A8/uni22230  on the respective modes 
+/uni03C8/uni2223i , right at the input. While the modal occupancies |c i|2 can vary 
+significantly during propagation as a result of weak nonlinearity—a 
+necessary ingredient for thermalization—they are always reshuffled 
+in a manner that U and 
+P remain invariant. A similar discussion 
+holds for conservative nonlinear optical multimode-cavity configu-
+rations28,29 that evolve in time, where in this case, the eigenvalues ε i 
+are now expressed in the frequency domain while the stored energy 
+E plays the role of U.
+In laying down our formulation, we assume that the non-inte -
+grability of the underlying nonlinear interactions enables the sys -
+tem to behave ergodically, thus allowing it to explore its constant 
+energy (U) and power (
+P) manifolds or all its accessible micro -
+states in a fair manner—covering it uniformly with respect to the 
+microcanonical probabilities
+30. Within this isolated microcanoni -
+cal ensemble, we may then pose the following question: If the total 
+optical power is subdivided into a very large number of indistin
+-
+guishable packets (each carrying the same infinitesimal amount of 
+power), in how many ways can one distribute them into M distinct 
+modes—subject to the constraint imposed by U and 
+P being con -
+stant? Given that, under these conditions, the number of such pack-
+ets per state is exceedingly high, maximization of entropy directly 
+leads to a subcase of the Bose–Einstein distribution—the so-called 
+Rayleigh–Jeans (RJ) distribution (see Methods). In this case, after 
+thermalization, the expectation values of the mode occupancies can 
+be obtained from |c
+i|2 = −T/(εi + μ), where the optical temperature T 
+and chemical potential μ result from the Lagrange multipliers asso-
+ciated with the constraints imposed by U and P, respectively. Here, 
+the dimensionless quantities T and μ represent intensive properties 
+of this system and have nothing to do with the actual thermal envi
+-
+ronment the optical multimode arrangement is embedded in. Along 
+these lines, the entropy of the system can now be obtained from 
+Boltzmann’s expression (S = In W, where S is the entropy and W is 
+number of accessible microstates), which leads to (see Methods)
+/uni2211=/uni2223/uni2223=Sc ln (1)
+i
+M
+i1
+2
+Interestingly, the entropy in equation (1) can in addition 
+describe non-equilibrium processes and provides a basis in estab -
+lishing a particular form of Boltzmann’s H function31. By adopting 
+non-equilibrium formulations, previous studies have considered 
+multiwave mixing kinetics in extended nonlinear systems, ranging 
+from χ
+(2) materials to saturable and non-local media 24,32–36. In con -
+trast, thermal equilibrium (leading to an RJ distribution) can only 
+be reached in non-extended nonlinear optical arrangements (hav -
+ing a finite number of modes), as long as the underlying nonlinear 
+mechanisms promote dynamical chaos so as to establish ergodicity. 
+In this respect, chaos is expected to take place in the system when
+-
+ever the additional invariants needed for integrability (besides the 
+Hamiltonian and the norm) are absent. The RJ distribution can 
+result under general conditions
+37–39 (see also Methods), an aspect 
+that was also highlighted in previous studies 33,40. We note that the 
+nature of the equilibrium thermodynamical problem at hand is such 
+that it requires a modal formulation, as opposed to a local descrip
+-
+tion of amplitude-phase statistics at distinct sites41–45.
+equation of state
+From the RJ distribution and the two system invariants U and P, we 
+can then derive the following equation of state (see Methods)
+P/uni03BC−=UM T (2)
+which relates the two intensive variables T and μ to the three exten-
+sive quantities U, M and P. To some extent, this equation is analogous 
+to that of an ideal gas, for example, pV = NkBT (ref. 22). Equation (2)  
+can be used to uniquely determine both the temperature and chemi-
+cal potential at thermal equilibrium, once the internal energy and 
+power are specified at the input of a nonlinear optical system with M 
+modes (see Methods). Figure 1a shows a schematic of an optical mul
+-
+timode fibre involving M ≈ 480 modes, when excited at a normalized 
+power P =.42 7 and internal energy U = 3.2 × 103, as dictated by the 
+input power distribution among modes (Fig. 1b). For these initial 
+conditions, our theoretical model predicts at steady state, a tempera
+-
+ture T = 5.37 and a chemical potential μ = −136.2. Numerical simu-
+lations performed on this same microcanonical ensemble system 
+are in excellent agreement with these predictions, once thermaliza
+-
+tion is attained (that is, the entropy S  is maximized). Note that in 
+this case, most of the power eventually finds its way to the lowest 
+group of modes (Fig. 1b)—a behaviour consistent with the process 
+of beam self-cleaning observed in experiments. A similar scenario 
+was previously considered in ref. 
+40, where the use of a finite number 
+of modes was crucial in regularizing the ultraviolet catastrophe that 
+could result from the RJ distribution. In actual systems, this ther
+-
+malization can be accelerated as a result of external perturbations 
+like, for example, small random mode coupling effects, intensity and 
+phase fluctuations in laser emission, fibre vibrations and so on
+46. We 
+next carry out simulations on a discrete (multicore) nonlinear optical 
+waveguide array, in this case a Lieb lattice (Fig. 1c), which is known 
+to exhibit a massive degree of degeneracy in its flat band, where ε
+i = 0. 
+For the U  and P input parameters used in this example (as speci -
+fied in Fig. 1d), we now theoretically expect a negative temperature 
+T = −0.76 with a chemical potential μ  = 6.6. Again, the numerically 
+obtained final power distribution among modes, after thermaliza -
+tion, is in full agreement with that anticipated from theory—only 
+this time the power tends to flow towards the highest group of 
+modes (Fig. 1d), in direct contrast to beam self-cleaning. Negative 
+temperatures are common to systems with a finite number of modes, 
+when the internal energy exceeds the mean value of the eigenvalue 
+spectrum. Such configurations are known to be ‘hotter than hot’
+47–49, 
+that is, the internal energy should always flow from a negative tem-
+perature region to a positive one. Similar results are also obtained for 
+a three-dimensional array of optical cavities (coupled resonator opti
+-
+cal waveguides, CROWs) where thermalization takes place instead 
+NATUre PHOTONiCs | VOL 13 | NOVEMBER 2019 | 776–782 | www.nature.com/ naturephotonics 777
+
+
+--- PAGE 3 ---
+Articles NaTurE PHoToNICs
+in time (Fig. 1e,f). In all our simulations, we make sure that the lin-
+ear part of the Hamiltonian remains invariant during evolution and 
+hence the system behaves in a quasi-linear manner for the particular 
+power levels used. In this regime, any soliton formation (represent
+-
+ing a phase transition) is inhibited.
+extensivity of entropy and euler equation
+We next express the entropy S of a microcanonical optical system as 
+a function of three extensive variables, 
+P=S SU M(, ,) , in a way simi-
+lar to that employed in standard thermodynamics22, where now the 
+number of modes plays the role of volume and the optical power is 
+analogous to the number of particles involved. As opposed to alter
+-
+native formulations provided in previous studies, we here establish 
+the fundamental thermodynamic equation 
+PS UM(, ,)  in terms of 
+all these three conserved quantities. In fact, failure to do so, violates 
+the very extensivity of the entropy itself. To justify this argument, let 
+us double, for example, the input power and energy 
+P U(, ), as well 
+as the number of modes M in a system. From the equation of state, 
+equation (2), one quickly concludes that in this case, the tempera -
+ture and chemical potential remain the same as before enlarging this 
+arrangement. We emphasize that in doubling the number of modes, 
+the eigenspectrum distribution should remain invariant, in other 
+words, the ‘material composition’ of the system should not change 
+(see Methods). Under these conditions, each eigenvalue ε
+i splits 
+into a closely spaced doublet, and hence from = /uni2211/uni2223/uni2223S cln i
+2, we find 
+that S → 2S. This directly implies that for an arbitrary proportional-
+ity factor λ, PP/uni03BB/uni03BB/uni03BB/uni03BB=S UM SU M(, ,) (, ,) —hence guaranteeing the 
+extensivity of the entropy with respect to PUM(, ,) , as required by 
+a self-consistent thermodynamic theory. From here, one can obtain 
+the following conjugate intensive variables: temperature, T, chemi
+-
+cal potential, μ, and ‘pressure’ , /uni0302p, via
+P
+/uni03BC= /uni2202
+/uni2202=− /uni2202
+/uni2202
+/uni0302
+= /uni2202
+/uni2202T
+S
+UT
+S p
+T
+S
+M
+1 ,, (3)
+We note that the aforementioned definitions for 1/T and μ/T are 
+congruent with the equation of state equation (2) (see Methods). 
+Meanwhile, it can be readily shown that 
+/uni2202/uni2215/uni2202= /uni0302/uni2215=/uni2215−SS pT SM() 1. 
+By using the fact that the entropy S is a homogeneous function of 
+PUM(, ,) , the Euler equation (see Methods) leads to a second equa-
+tion of state that now relates seven thermodynamic variables in this 
+nonlinear multimode optical system, that is
+P/uni03BC=− + /uni0302ST Up M (4)
+Thermodynamic forces
+We now illustrate the versatility of the formalism developed above 
+in predicting the thermodynamic behaviour of complex, nonlin
+-
+ear heavily multimoded optical arrangements. Figure 2 illustrates 
+two square lattice systems each involving 20 × 10 sites. The array 
+on the left is excited with a left-hand circular polarization where 
+the input power and energy are 
+P =.41 5LHP  and ULHP = 15.4. In con-
+trast, the lattice on the right is excited with a right-hand circular 
+–4 0 4 8
+Eigenfrequency, /uni03B5
+0
+0.2
+0.4
+0.6
+Simulation
+Theory
+Input
+–5 0 5
+0
+0.1
+0.2
+0.3
+0.4
+Theory
+02 04 06 08 0 100 120 140
+0
+1
+2
+3
+4
+5
+6
+Propagation constant, /uni03B5
+Simulation
+Theory
+Input
+ac e
+b d f
+Mode occupancies, |ci|2
+Mode occupancies, |ci|2
+Mode occupancies, |ci|2
+Propagation constant, /uni03B5 
+Simulation
+Input
+Fig. 1 | Thermalization dynamics in nonlinear multimode waveguides and cavity structures. a, A schematic of a graded-index multimode fibre system 
+indicating the onset of thermalization, manifested as beam self-cleaning during propagation. b, The resulting RJ distributions after thermalization versus 
+normalized propagation constants. In this case, the final optical temperature is positive, T = 5.37, indicating a pronounced population in the lower-order 
+modes. c, A nonlinear multicore Lieb waveguide lattice. d, Corresponding modal distributions at thermal equilibrium. Here, the final temperature is 
+negative, T = −0.76, thus promoting significant population in higher-order modes. The heavy degeneracy in the flat band of the Lieb lattice does not affect 
+the thermalization process. e, A three-dimensional coupled cavity nonlinear system. f, Resulting modal distributions after thermalization in time in a 
+configuration involving 1,000 resonators. The final temperature and chemical potential at equilibrium are T = 1.75 and μ = −7.7. In all figures, the dashed 
+curves represent the modal excitation distribution at the input, with random initial phases. For more information, see Supplementary Information.
+NATUre PHOTONiCs | VOL 13 | NOVEMBER 2019 | 776–782 | www.nature.com/ naturephotonics778
+
+
+--- PAGE 4 ---
+ArticlesNaTurE PHoToNICs
+00 .5 1.01 .5 2.0
+Distance, z
+0
+50
+100Entropy change, /uni2206S 
+RHP
+LHP
+Total
+–40
+–20
+0
+20
+Energy, U 
+RHP
+LHP
+LHP = 41.5
+ULHP = 15.4
+RHP = 17.9
+URHP = –34.9
+TLHP = –2
+/uni2206U
+µLHP = –11, µRHP = –25 
+T = 1.12
+µLHP = 10
+a
+00 .5 1.01 .5 2.0
+Distance, z
+b
+c
+µRHP = –4.75
+TRHP = 0.25
+Fig. 2 | Thermalization in a canonical-like optical multimode nonlinear configuration involving two circular polarizations. a, A schematic of two 
+separate waveguide arrays, each with 200 sites. The lattice on the left is excited with a left-circular polarization (LHP) while the one on the right with a 
+right-handed polarization (RHP). The corresponding initial power and internal energies are listed in the figure. Once the two subsystems reach thermal 
+equilibrium, they merge together. b, After merging, the two species (LHP and RHP) are now allowed to exchange energy ΔU, from hot (red) to cold (blue), 
+as also indicated in a. Eventually the two circular polarizations reach a common temperature T = 1.12, albeit with different chemical potentials, as predicted 
+by theory and in agreement with numerical simulations. Dashed lines indicate the theoretical predictions for the thermalized energy in each of the two 
+species. c, Corresponding changes in entropy for the two polarizations in the combined lattice, given that S
+T = SLHP + SRHP.
+/uni03BA2
+/uni03BA4
+/uni03BA1
+/uni03BA3/uni03BA1
+/uni03BA2
+Ty = 1
+Tx = 0.05
+µy = –14  
+µx = –3.51
+a b
+c
+µx = –13.8, µy = –8.3
+T = 0.54
+∆U
+00 .5 1.01 .5 2.0
+Distance, z
+–30
+–20
+–10
+0
+Energy, U
+–50
+0
+50
+100
+150
+200
+Entropy change, /uni2206S
+00 .5 1.01 .5 2.0
+Distance, z
+Rectangular
+Graphene
+y = 31
+Uy = –13
+x = 8
+Ux = –18
+Rectangular
+Graphene
+Total
+Fig. 3 | Thermalization of two different optical waveguide lattices in thermal contact. a, An optical graphene-like array (right) with 420 sites is brought in 
+contact with a 200-site rectangular lattice (left) as shown in the inset, after the two lattices separately reach thermal equilibrium. The graphene lattice is 
+excited with 
+ŷ-polarized light and the rectangular one with /uni0302x. The thermal contact layer (shown in purple) allows for energy exchange ΔU via polarization 
+cross-phase modulation while preventing any power transfer between the two lattices. The two subsystems, set initially at (Ty, μy) = (1, −14) and (Tx, μx)  
+= (0.05, −3.51), eventually reach a common temperature T = 0.54. Unlike in Fig. 2, where the two gases share the same vessel, here energy transfer takes 
+place through a single diathermic layer. b, Evolution of energy transfer as a function of distance. Dashed lines show the predictions for energy in each of 
+the two species at equilibrium. c, Corresponding entropy changes in the two lattices where S
+T = Sx + Sy.
+NATUre PHOTONiCs | VOL 13 | NOVEMBER 2019 | 776–782 | www.nature.com/ naturephotonics 779
+
+
+--- PAGE 5 ---
+Articles NaTurE PHoToNICs
+polarization with P =.17 9RHP  and URHP = −34.9. Numerical simula-
+tions show that these two subsystems finally reach thermal equi -
+librium at (T LHP, μLHP) = (−2, 10) and (T RHP, μRHP) = (0.25, −4.75), 
+in full accord with theory. Eventually, they are brought in contact, 
+thus forming a regular square lattice with 400 sites. In this new 
+canonical-like ensemble, the total energy U T = ULHP + URHP is con -
+served, while the respective power components PLHP and PRHP in 
+each polarization remain invariant. After merging, the two polar -
+izations start to exchange energy dU through cross-phase modu -
+lation (Supplementary Information), where the change in the total 
+entropy (ST) is governed by the second law of thermodynamics, 
+=− /uni2265−−ST TUd( )d 0TL HP
+1
+RHP
+1
+LHP , (see Methods). This implies that 
+the internal energy always flows from hotter to colder objects, in 
+this case from the left-circular polarization states to the right. Once 
+the composite system is thermalized at equilibrium, the two polar
+-
+izations attain the same temperature T = 1.12 while the chemical 
+potentials settle to different values μLHP = −11 and μRHP = −25 (since 
+no power exchange occurs), as predicted by theory and confirmed 
+by simulations. The situation here is analogous to that of an ideal 
+gas involving two species of particles (such as oxygen and nitrogen), 
+set at different initial temperatures and then allowed to mix in the 
+same vessel—thus reaching the same final temperature but differ
+-
+ent chemical potentials. In all cases, maximization of the entropy 
+indicates optical thermal equilibrium. Figure 3 depicts another 
+situation where two different array subsystems or ‘solids’ having 
+different band structures are brought into thermal contact. The 
+rectangular lattice on the left is excited with 
+/uni0302x-polarized light and is 
+at thermal equilibrium (Tx, μx) = (0.05, −3.51). Meanwhile, light in 
+the right (graphene) lattice is /uni0177-polarized and at steady state reaches 
+(Ty, μy) = (1, −14). The thermal contact layer in between allows the 
+two linear polarizations to locally interact via cross-phase modu -
+lation without again exchanging power, that is, Px and Py remain 
+invariant. For a possible design, see Supplementary Methods and 
+Supplementary Fig. 2. Unlike the previous situation, the two polar
+-
+izations are confined in their respective arrays, only exchanging 
+energy U through the thermally permeable wall. In other words, 
+this is reminiscent of two different solids, initially kept at different 
+temperatures and then brought together. Again, in this case, the 
+two subsystems reach the same temperature but different chemical 
+potentials since there is no power transfer.
+Figure 4 shows the possibility of two different optical nonlinear 
+multimoded subsystems (a Lieb and a square lattice) exchanging 
+both energy and power, while the total energy U
+T = Ux + Uy and total 
+power P PP=+xyT  are conserved. The Lieb subsystem on the left 
+has 300 sites and is excited with /uni0302x-polarized light while the one on 
+the right involves 400 modes and carries the /uni0177 polarization. This 
+grand canonical-like ensemble is analogous to that of two solids 
+or gases that simultaneously allow both heat and particle transfer. 
+A possible design for such an optically permeable wall that allows 
+in addition, four-wave mixing mediated power exchange between 
+the 
+/uni0302x and /uni0177 polarizations, is provided in Supplementary Methods 
+and Supplementary Fig. 3. As before, cross-phase modulation is 
+responsible for energy exchange. Before merging together, the sub
+-
+systems are at thermal equilibrium having (T x, μx) = −0.17, 4.21) 
+and ( Ty, μy) = (0.065, −4.956). Once in contact, computer simu -
+lations show that they now attain not only the same temperature 
+T = −0.42 but also the same chemical potential μ = 6.46, in excel
+-
+lent agreement with results anticipated from the theoretical for -
+malism developed above. Again, the response of the combined 
+system is driven by the second law of thermodynamics, since now 
+P/uni03BC/uni03BC=− +− /uni2265−− −−ST TU TTd( )d () d0xy xy yx xxT
+11 11 . This latter equa -
+tion directly implies that, in addition to having energy transfer  
+from a hot to a cold object, the optical power will flow between the 
+two polarizations in this multimode arrangement towards the sub
+-
+system with a lower chemical potential until thermal equilibrium 
+is reached.
+isentropic expansions/ compressions and Carnot-like cycles
+We now consider the interesting possibility of an all-optical Carnot-
+like cycle mediated by successive adiabatic or isentropic (dS = 0) 
+expansions and compressions, taking place between a cold and a 
+hot subsystem. An example of a nonlinear multimode array under
+-
+going an adiabatic expansion is shown in Fig. 5a. During this pro -
+cess, the number of modes remains the same while the discrete 
+Hamiltonian energy U decreases during expansion as a result of the 
+reduction in coupling strengths (see Methods). Similarly, during 
+compression the energy increases. Under adiabatic conditions, the 
+mode occupancies |c
+i|2 remain invariant and as a result the process 
+Ty = 0.065
+∆U
+µy = –4.956
+b
+µ = 6.46
+T = –0.42
+0246 81 0
+Distance, z
+–50
+0
+50
+100Energy, U
+Rectangular
+Lieb
+a
+c
+02468 10
+Distance, z
+15
+20
+25
+30
+35
+40
+Power, 
+Rectangular
+Lieb
+02468 10
+Distance, z
+0
+200
+400
+600Entropy change, /uni2206S
+Rectangular
+Lieb
+Total
+d
+–5 05
+Propagation constant, /uni03B5
+0
+0.1
+0.2
+0.3
+Rectangular
+Lieb
+Theory
+Mode occupancies, |ci|2
+e
+y = 16
+Uy = –53
+/uni03BA2/uni03BA1
+/uni03BA1 /uni03BA1/uni03BA1
+Tx = –0.17
+µx = 4.21
+Ux = 115
+x = 39
+∆
+Fig. 4 | Thermalization in a grand canonical-like configuration involving 
+a Lieb and a rectangular nonlinear optical lattice. a, As in Fig. 3, the two 
+different arrays are excited with different polarizations and are brought 
+together after each one of them reaches thermal equilibrium for the 
+parameters provided in the figure. In addition to allowing energy transfer 
+ΔU, the contact layer is now designed to permit power exchange 
+P/uni0394 
+between the two polarizations. b,c, Evolution of optical power (b) and 
+internal energy (c) during propagation. In this case, both the optical power 
+and internal energy settle down to the predicted values (dashed lines). 
+d, Corresponding entropic evolution for the entire system and the two 
+subsystems. e, Resulting RJ distribution when the entire system finally 
+thermalizes at the same negative temperature T = −0.42, as predicted by 
+theory and confirmed numerically. In this case, the two species reach the 
+same chemical potential as well.
+NATUre PHOTONiCs | VOL 13 | NOVEMBER 2019 | 776–782 | www.nature.com/ naturephotonics780
+
+
+--- PAGE 6 ---
+ArticlesNaTurE PHoToNICs
+is isentropic, given that /uni2211=/uni2223/uni2223S cIn i
+2. From here, one can formally 
+prove that the following laws hold during isentropic compressions 
+or expansions:
+/uni03BC=T constant (5a)
+=U
+T constant (5b)
+Interestingly, equation (5a) is fully analogous to that expected 
+from an ideal monoatomic gas undergoing isentropic transforma -
+tions. Meanwhile, equation (5b) indicates that as the energy goes 
+up or down, so does the temperature in an analogous fashion. In 
+other words, during compression the temperature increases while 
+it decreases during expansion. These effects will now be utilized 
+to implement an all-optical ‘refrigeration’ cycle whereby energy is 
+extracted from a cold multimode lattice (right) and transferred to 
+a hotter system (left)—see Fig. 5b . The optical multimode system 
+in between acts as a ‘refrigerant’ whereby the temperature first falls 
+after expansion, thus inducing energy extraction from the cold 
+object on contact. After it gets detached from the right arrange
+-
+ment, it undergoes a compression (thus increasing its tempera -
+ture) to deliver the extracted energy to the hot system on the left. 
+In essence, the three subsystems in Fig. 5b are allowed to exchange 
+energy via contact layers but not optical power, as in the canonical-
+like ensemble arrangement presented in Fig. 3. The Carnot-like 
+cycle corresponding to this process is depicted in Fig. 5c. Such opti
+-
+cal refrigeration schemes can be judiciously deployed in high-power 
+multimode fibre sources where the aim is to eventually drive the 
+optical power into the lower group of modes via cooling—thus pro
+-
+ducing a high-quality output beam that is nearly free of speckle.
+Conclusions
+We have developed a thermodynamical formalism that can be  
+utilized in a versatile manner to not only explain but also pre -
+dict the complex response of nonlinear heavily multimoded 
+optical systems. The thermodynamic laws derived here are uni
+-
+versal. This theoretical framework can be used to devise novel all-  
+optical techniques through which the equilibrium modal distribu -
+tion (temperature, chemical potential) in a particular subsystem 
+can be controlled at will. The principles derived here are not exclu
+-
+sive to optical structures such as waveguides or cavities but can 
+also be employed in a straightforward manner in numerous other 
+bosonic arrangements.
+Online content
+Any methods, additional references, Nature Research reporting 
+summaries, source data, statements of code and data availability and 
+associated accession codes are available at https://doi.org/10.1038/
+s41566-019-0501-8.
+Received: 29 November 2018; Accepted: 30 June 2019;  
+Published online: 19 August 2019
+r eferences
+ 1. Richardson, D., Fini, J. & Nelson, L. Space-division multiplexing in optical 
+fibres. Nat. Photon. 7, 354–362 (2013).
+ 2. Li, G., Bai, N., Zhao, N. & Xia, C. Space-division multiplexing: the next 
+frontier in optical communication. Adv. Opt. Photon. 6, 413–487 (2014).
+ 3. Ryf, R. et al. Mode-division multiplexing over 96 km of few-mode fiber using 
+coherent 6 × 6 MIMO processing. J. Lightwave Technol. 30, 521–531 (2012).
+ 4. Fan, S. & Kahn, J. M. Principal modes in multimode waveguides. Opt. Lett.  
+30, 135–137 (2005).
+ 5. Xiong, W . et al. Complete polarization control in multimode fibers with 
+polarization and mode coupling. Light Sci. Appl. 7, 54 (2018).
+ 6. Ambichl, P . et al. Super- and anti-principal-modes in multimode waveguides. 
+Phys. Rev. X 7, 041053 (2017).
+Compression
+(heating)
+ba
+c
+Expansion
+(cooling)
+I
+Compression
+II
+Contact
+III
+Expansion
+IV
+Contact
+–460 –458 –456 –454
+Entropy, S
+0
+0.5
+1.0
+1.5
+2.0
+2.5Temperature, T 
+1
+2
+3
+4
+5
+I
+II
+III
+V
+IV
+/uni2206
+U < 
+0
+/uni2206/uni2206
+U > 
+0
+/uni2206U
+/uni2206U
+/uni2206U
+Hot
+C/E cycle
+Cold
+Fig. 5 | All-optical refrigeration via Carnot cycles. a, During adiabatic isentropic compressions, or expansions, the optical ‘gas’ heats up or cools down, 
+respectively. This is achieved by altering the internal energy U through globally changing the coupling strengths between the individual elements 
+comprising a multimode nonlinear optical array. b, Successive compression and expansion (C/E) cycles are used to achieve refrigeration in a particular 
+subsystem (cold subsystem). In this configuration, three array subsystems are involved that are cyclically brought in thermal contact as shown in  
+Fig. 3, allowing energy transfer ΔU from hot to cold. The array in the middle acts as a refrigerant by undergoing a sequence of successive expansions and 
+compressions. After expanding, its temperature drops below that of the cold optical array subsystem on the right, thus extracting energy from it and hence 
+further cooling it down during contact. This excess energy is then passed on to the hotter subsystem on the left (during contact) after the array in the 
+middle goes through an isentropic compression—during which its temperature exceeds that of the hot array. c, The temperature–entropy Carnot cycle 
+corresponding to these four events. Dashed lines indicate the ideal Carnot cycle for this configuration. The numbered green dots represent sequential end 
+points in the Carnot cycle in the order they occurred.
+NATUre PHOTONiCs | VOL 13 | NOVEMBER 2019 | 776–782 | www.nature.com/ naturephotonics 781
+
+
+--- PAGE 7 ---
+Articles NaTurE PHoToNICs
+ 7. Poletti, F . & Horak, P . Description of ultrashort pulse propagation in 
+multimode optical fibers. J. Opt. Soc. Am. B 25, 1645–1654 (2008).
+ 8. Mafi, A. Pulse propagation in a short nonlinear graded-index multimode 
+optical fiber. J. Lightwave Technol. 30, 2803–2811 (2012).
+ 9. Pourbeyram, H., Agrawal, G. P . & Mafi, A. Stimulated Raman scattering 
+cascade spanning the wavelength range of 523 to 1750 nm using a graded-
+index multimode optical fiber. Appl. Phys. Lett. 102, 201107 (2013).
+ 10. Wright, L. G., Christodoulides, D. N. & Wise, F . W . Spatiotemporal 
+mode-locking in multimode fiber lasers. Science  358, 94–97 (2017).
+ 11. Longhi, S. Modulational instability and space time dynamics in nonlinear 
+parabolic-index optical fibers. Opt. Lett.  28, 2363–2365 (2003).
+ 12. Lopez-Galmiche, G. et al. Visible supercontinuum generation in a graded 
+index multimode fiber pumped at 1064 nm. Opt. Lett.  41, 2553–2556 (2016).
+ 13. Krupa, K. et al. Observation of geometric parametric instability induced by 
+the periodic spatial self-imaging of multimode waves. Phys. Rev. Lett. 116, 
+183901 (2016).
+ 14. Lopez-Aviles, H. E. et al. A systematic analysis of parametric instabilities in 
+nonlinear parabolic multimode fibers. APL Photon. 4, 022803 (2019).
+ 15. Krupa, K. et al. Spatiotemporal characterization of supercontinuum extending 
+from the visible to the mid-infrared in a multimode graded-index optical 
+fiber. Opt. Lett. 41, 5785–5788 (2016).
+ 16. Renninger, W . H. & Wise, F . W . Optical solitons in graded-index multimode 
+fibres. Nat. Commun. 4, 1719 (2013).
+ 17. Wright, L. G., Christodoulides, D. N. & Wise, F . W . Controllable spatiotemporal 
+nonlinear effects in multimode fibres. Nat. Photon. 9, 306–310 (2015).
+ 18. Liu, Z., Wright, L. G., Christodoulides, D. N. & Wise, F . W . Kerr self-cleaning 
+of femtosecond-pulsed beams in graded-index multimode fiber. Opt. Lett.  41, 
+3675–3678 (2016).
+ 19. Krupa, K. et al. Spatial beam self-cleaning in multimode fibres. Nat. Photon.  
+11, 237–241 (2017).
+ 20. Kolesik, M. & Moloney, J. V . Nonlinear optical pulse propagation simulation: 
+from Maxwell’s to unidirectional equations. Phys. Rev. E 70, 036604 (2004).
+ 21. Agrawal, G. P . Nonlinear Fiber Optics 5th edn (Springer, 2000).
+ 22. Pathria, R. K. & Beale, P . D. Statistical Mechanics 3rd edn (Elsevier  
+Science, 2011).
+ 23. Jaynes, E. T. Information theory and statistical mechanics. Phys. Rev. 106, 
+620–630 (1957).
+ 24. Picozzi, A. et al. Optical wave turbulence: towards a unified nonequilibrium 
+thermodynamic formulation of statistical nonlinear optics. Phys. Rep. 542, 
+1–132 (2014).
+ 25. Chiocchetta, A., Larré, P . É. & Carusotto, I. Thermalization and Bose–
+Einstein condensation of quantum light in bulk nonlinear media. Europhys. 
+Lett. 115, 24002 (2016).
+ 26. Stone, J. M., Yu, F . & Knight, J. C. Highly birefringent 98-core fiber. Opt. Lett.  
+39, 4568–4570 (2014).
+ 27. Christodoulides, D. N., Lederer, F . & Silberberg, Y . Discretizing light behaviour 
+in linear and nonlinear waveguide lattices. Nature 424, 817–823 (2003).
+ 28. Y ariv, A., Xu, Y ., Lee, R. K. & Scherer, A. Coupled-resonator optical 
+waveguide: a proposal and analysis. Opt. Lett.  24, 711–713 (1999).
+ 29. Vahala, K. J. Optical microcavities. Nature 424, 839–846 (2003).
+ 30. Rigol, M., Dunjko, V . & Olshanii, M. Thermalization and its mechanism for 
+generic isolated quantum systems. Nature 452, 854–858 (2008).
+ 31. Zakharov, V . E., L ’vov, V . S. & Falkovich, G. Kolmogorov Spectra of Turbulence 
+I: Wave Turbulence (Springer Science & Business Media, 2012).
+ 32. Dyachenko, S., Newell, A. C., Pushkarev, A. & Zakharov, V . E. Optical 
+turbulence: weak turbulence, condensates and collapsing filaments in the 
+nonlinear Schrödinger equation. Physica D 57, 96–160 (1992).
+ 33. Picozzi, A. Towards a nonequilibrium thermodynamic description of 
+incoherent nonlinear optics. Opt. Express  15, 9063–9083 (2007).
+ 34. Lagrange, S., Jauslin, H. R. & Picozzi, A. Thermalization of the dispersive 
+three-wave interaction. Europhys. Lett. 79, 64001 (2007).
+ 35. Picozzi, A. & Rica, S. Condensation of classical optical waves beyond  
+the cubic nonlinear Schrödinger equation. Opt. Commun.  285,  
+5440–5448 (2012).
+ 36. Sun, C. et al. Observation of the kinetic condensation of classical waves. Nat. 
+Phys. 8, 470–474 (2012).
+ 37. Davis, M., Morgan, S. & Burnett, K. Simulations of Bose fields at finite 
+temperature. Phys. Rev. Lett. 87, 160402 (2001).
+ 38. Davis, M., Morgan, S. & Burnett, K. Simulations of thermal Bose fields in the 
+classical limit. Phys. Rev. A 66, 053618 (2002).
+ 39. Klaers, J., Schmitt, J., Vewinger, F . & Weitz, M. Bose–Einstein condensation of 
+photons in an optical microcavity. Nature 468, 545–548 (2010).
+ 40. Aschieri, P ., Garnier, J., Michel, C., Doya, V . & Picozzi, A. Condensation and 
+thermalization of classsical optical waves in a waveguide. Phys. Rev. A 83, 
+033838 (2011).
+ 41. Rasmussen, K. Ø., Cretegny, T., Kevrekidis, P . G. & Grønbech-Jensen, N. 
+Statistical mechanics of a discrete nonlinear system. Phys. Rev. Lett. 84, 
+3740–3743 (2000).
+ 42. Silberberg, Y ., Lahini, Y ., Bromberg, Y ., Small, E. & Morandotti, R.  
+Universal correlations in a nonlinear periodic 1D system. Phys. Rev. Lett. 102, 
+233904 (2009).
+ 43. Kottos, T. & Shapiro, B. Thermalization of strongly disordered nonlinear 
+chains. Phys. Rev. E 83, 062103 (2011).
+ 44. Rumpf, B. Transition behavior of the discrete nonlinear Schrödinger equation. 
+Phys. Rev. E 77, 036606 (2008).
+ 45. Derevyanko, S. A. Thermalized polarization dynamics of a discrete optical-
+waveguide system with four-wave mixing. Phys. Rev. A 88, 033851 (2013).
+ 46. Fusaro, A., Garnier, J., Krupa, K., Millot, G. & Picozzi, A. Dramatic 
+acceleration of wave condensation mediated by disorder in multimode fibers. 
+Phys. Rev. Lett. 122, 123902 (2019).
+ 47. Purcell, E. M. & Pound, R. V . A nuclear spin system at negative temperature. 
+Phys. Rev. 81, 279–280 (1951).
+ 48. Ramsey, N. F . Thermodynamics and statistical mechanics at negative absolute 
+temperatures. Phys. Rev. 103, 20–28 (1956).
+ 49. Braun, S. et al. Negative absolute temperature for motional degrees of 
+freedom. Science 339, 52–55 (2013).
+Acknowledgements
+We thank G. Tan and Y . Huang for computing support. We acknowledge financial 
+support by the Office of Naval Research (ONR) (MURI N00014-17-1-2588 and N00014-
+18-1-2347), the National Science Foundation (NSF) (EECS-1711230) and the Qatar 
+National Research Fund (NPRP9-020-1-006).
+Author contributions
+All authors contributed extensively to the work presented in this paper. F .O.W ., A.U.H. 
+and D.N.C. developed the theoretical formalism. F .O.W . performed the calculation. 
+F .O.W ., A.U.H. and D.N.C. wrote the paper. D.N.C. supervised the project.
+Competing interests
+The authors declare no competing interests.
+Additional information
+Supplementary information is available for this paper at https://doi.org/10.1038/
+s41566-019-0501-8.
+Reprints and permissions information is available at www.nature.com/reprints.
+Correspondence and requests for materials should be addressed to D.N.C.
+Publisher’s note: Springer Nature remains neutral with regard to jurisdictional claims in 
+published maps and institutional affiliations.
+© The Author(s), under exclusive licence to Springer Nature Limited 2019
+NATUre PHOTONiCs | VOL 13 | NOVEMBER 2019 | 776–782 | www.nature.com/ naturephotonics782
+
+
+--- PAGE 8 ---
+ArticlesNaTurE PHoToNICs
+Methods
+Mode occupancy distribution. We list the number of ways (W) in which one 
+can distribute N indistinguishable packets of power (or ‘photons’ at a specific 
+wavelength) in M distinct optical modes having energy levels ε
+i (propagation 
+constants), each associated with a degeneracy gi (gi could also represent the number 
+of clustered sublevels22—see Supplementary Fig. 4). To do so, we assign to each 
+εi level group or cell, ni discrete power packets that are meant to be distributed 
+over gi distinguishable compartments. From here one finds that Wi = (ni + gi − 1)!/
+[ni!(gi−1)!]. Hence, the total number of ways W can be obtained from
+/uni220F…=
++−
+−Wn nn
+ng
+ng(, ,, )
+(1 )!
+!( 1)!i
+M
+i i
+i i
+123
+The entropy of the system is given by SN = InW. Given that in actual settings 
+ni >> 1, and that In n! = nIn n − n (Stirling approximation), we find
+/uni2211=+ −+ −− +− −+ −−Sn gn gn gn nn g(1 )l n( 1) (1 )l nl n( 1)!N i
+M
+i i i i i i ii i i
+The entropy must be then maximized under the following two constraints:
+/uni2211=Nn
+i
+M
+i
+/uni2211/uni03B5=−En
+i
+M
+ii
+where E represents the total ‘internal energy’ in the system and N the total number 
+of power packets or ‘particles’ . Extremization by means of two Lagrange multipliers 
+α, β leads to a Bose–Einstein distribution
+
+
+
+
+
+
+
+
+/uni2211/uni2211/uni03B1/uni03B2/uni03B5/uni2202
+/uni2202++ =n Sn n 0
+i
+N
+i
+M
+i
+i
+M
+ii
+=
+−/uni03B1/uni03B2/uni03B5−−
+n
+g e
+1
+1
+i
+i
+i
+Keeping in mind that even in heavily multimoded nonlinear optical systems, 
+the number of power (or energy) packets is much larger than the number of 
+available modes in a cluster, ni >> gi, we conclude that
+/uni2192/uni03B1/uni03B2/uni03B5−−e 1i
+/uni03B1/uni03B2/uni03B5−/uni2243−−/uni03B1/uni03B2/uni03B5−−e 1 i
+i
+In doing so, the Bose–Einstein distribution readily reduces to an RJ 
+distribution, that is
+/uni03B1/uni03B2/uni03B5=− +
+n
+g
+1
+(6)
+i
+i i
+We would like to mention that in an optical waveguide multimode system, the 
+eigenenergies are positioned according to ε1 ≤ ε2 ≤ ε3….≤ εM, where εM represents 
+the energy of the lowest-order mode (ground state) while ε1 that of the highest. The 
+reason for this particular choice of sequence is that we measure these propagation 
+constants from the cladding region, in which case the ground state has the highest 
+eigenvalue. This situation is reversed in nonlinear multimode cavity systems.
+Optical entropy. The optical entropy can be directly obtained from the equation:
+/uni2211=+ −+ −− +− −+ −−Sn gn gn gn nn g(1 )l n( 1) (1 )l nl n( 1)!N
+i
+M
+i i i i i i ii i i
+derived above. Given that in a nonlinear multimoded optical system, ni/gi >> 1, that 
+is, each mode is very highly populated, one can then use a Taylor expansion and 
+omit small terms:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/uni2211
+/uni2211
+=+ −+
+−
+−+ −− −
+=+ −+ +−
+−
+−+ −
+−−
+Sn gn
+g
+n gn ng
+ng nn g
+g
+n gn n
+g
+(1 )l n1
+1
+1l nl n( 1)!
+(1 )l n( 1)
+1
+1l n
+ln(1 )!
+N
+i
+M
+i i i
+i
+i
+i ii i
+i
+M
+i i ii i
+i
+i
+i ii
+i
+From here, since ni >> gi, one quickly finds that /uni2245/uni2211S gnlnN i
+M
+i i, or more 
+conveniently the optical entropy can now be written as:
+/uni2211=Sn lnN
+i
+M
+i
+where in obtaining our last result we have set gi = 1 since the degeneracies were 
+just used for clustering purposes. Moreover, M now represents the total number 
+of modes. Interestingly, this same entropy also applies in other settings like, for 
+example, image restoration50. In an optical system, the power in each mode |ci|2 is 
+proportional to the number of infinitesimal power packets ni in each εi level. The 
+proportionality factor in this case can be selected in such a way that ni = nc|ci|2, 
+where nc represents the number of power packets per unit of normalized power/
+energy. Hence, the entropy can now be viewed as the sum of two components
+/uni2211/uni2211=+ ||
+==
+Sn cln() lnN
+i
+M
+i
+M
+i
+1
+c
+1
+2
+Since nc is a constant, the first part in the above equation represents a floor 
+(a reference point) in the entropy while the second one denotes a more relevant 
+entropic component that responds to nonlinear mode mixing. Hence from this 
+point on, we write
+/uni2211=/uni2223/uni2223
+=
+Sc ln (7)
+i
+M
+i
+1
+2
+By adopting the more conventional definitions for temperature and chemical 
+potential, that is, α = μ(Tnc)−1 and β = (Tnc)−1, equation (6) reduces to
+/uni03B5/uni03BC/uni2223/uni2223=− +c T (8)i
+i
+2
+Finally, by again using ni = nc|ci|2, the optical observables associated with 
+the total power P and internal energy U (Supplementary Information) can be 
+expressed as follows
+/uni2211/uni03B5=− /uni2223/uni2223Uc (9)
+i
+M
+ii
+2
+P /uni2211=/uni2223/uni2223c (10)
+i
+M
+i
+2
+Derivation of the first equation of state. After manipulating the expressions for 
+the optical internal energy and power, we obtain
+P
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/uni2211/uni2211/uni03BC /uni03B5
+/uni03B5/uni03BC
+/uni03BC
+/uni03B5/uni03BC−= + − −
++ ==U
+TT M1
+i
+M
+i
+ii i
+M
+Hence
+P/uni03BC−=UM T (11)
+Predicting T and μ of a microcanonical ensemble at equilibrium. The 
+temperature T and chemical potential μ can be directly determined from 
+either equation (9) or equation (10) by invoking the first equation of state 
+equation (11) to eliminate one variable among T and μ. For example, using the 
+equilibrium modal distribution in equation (8) and given that from equation (11), 
+P/uni03BC=− − UM T()1 , we find that
+P
+P/uni2211/uni2211/uni03B5/uni03BC/uni03B5
+=− + =−
++− −
+TT
+UM T()i
+M
+i i
+M
+i
+1
+For a given input power P and internal energy U, and once the eigenspectrum 
+εi for this M-mode system is known, the only unknown variable T can be uniquely 
+determined by solving the equation above. Note that the only acceptable solution 
+for T is the one that keeps each occupancy |c
+i|2 positive (equation (8)). From here, 
+one can then obtain the chemical potential μ through equation (11).
+Extensivity of the optical entropy. As previously indicated, at equilibrium, the 
+entropy of a given multimode optical system is written as
+P
+
+
+
+
+
+
+
+/uni2211/uni2211/uni03B5/uni03BC=/uni2223/uni2223=− +SU Mc T(, ,) ln ln
+i
+M
+i
+i
+M
+i
+2
+NATUre PHOTONiCs | www.nature.com/ naturephotonics
+
+
+--- PAGE 9 ---
+Articles NaTurE PHoToNICs
+Let us now, for example, double the optical arrangement M → 2M in such a 
+way that the structure of the system, or the profile of the density of states, remains 
+invariant (see Supplementary Fig. 5). At the same time, we double the input optical 
+power and internal energy: PP/uni2192/uni2192U U2, 2 . From equation (11), we find that T 
+and μ still remain the same since P/uni03BC−=UM T2 22 . The same conclusion can be 
+reached by directly solving equations (9) and (10).
+Since each energy level εi now splits into two closely spaced energy levels εi1 
+and εi2, where εi1 ≈ εi2 ≈ εi, the entropy now becomes
+P
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/uni2211/uni03BC/uni03B5/uni03BC/uni03B5=− + +− +SU M TT(2 ,2 ,2 )l nl n
+i
+M
+ii12
+Hence
+PP
+
+
+
+
+
+
+
+/uni2211/uni03BC/uni03B5=− + =SU M T SU M(2 ,2 ,2 )2 ln 2( ,, )
+i
+M
+i
+In more general terms, PP/uni03BB/uni03BB/uni03BB/uni03BB=S UM SU M(, ,) (, ,)
+Thermodynamic driving forces of temperature, chemical potential and 
+pressure. We next show that the temperature can be self-consistently obtained 
+from the fundamental equation of thermodynamics via:
+/uni2202
+/uni2202=S
+UT
+1 (12)
+Since P/uni03BC=− − UM T()1 , from equations (7) and (8) we obtain
+P
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/uni2211/uni2211/uni03B5/uni03BC/uni03B5
+= −
++ =
+−− −
+S TT
+UM T
+ln ln
+()i
+M
+i i
+M
+i
+1
+P/uni2202
+/uni2202 = /uni2202
+/uni2202+ /uni2202
+/uni2202
+/uni2202
+/uni2202
+SU MT
+U
+S
+U
+S
+T
+T
+U
+(, ,; )
+PM,
+It can be directly seen that =/uni2202
+/uni22020S
+T , since
+P/uni2211/uni2211/uni03B5/uni03BC
+/uni2202
+/uni2202=− −− =−=S
+TT
+M
+T
+TM
+T
+M
+T
+1 0
+i
+M
+i
+M
+i
+This leaves us with
+P
+P
+P
+P
+/uni2211/uni2211/uni03B5
+/uni2202
+/uni2202 = /uni2202
+/uni2202=
+−− −
+=/uni2223/uni2223SU MT
+U
+S
+U UM T T c(, ,; )
+()
+11
+PM i
+M
+i i
+M
+i
+,
+1
+1
+2
+P
+/uni21D2/uni2202
+/uni2202=S
+UT
+1
+M,
+We next prove that the chemical potential can be formally defined according to
+P
+/uni03BC/uni2202
+/uni2202=−S
+T (13)
+in a manner consistent with the first equation of state equation (11). If we  
+instead write
+P/uni03BC= −T U
+M
+and substitute it into equations (7) and (8), one obtains:
+P
+
+
+
+
+
+
+/uni2211/uni03BC
+/uni03B5/uni03BC= −
+−−S U
+Mln ()i
+M
+i
+P
+PP P
+/uni03BC
+/uni03BC
+/uni03BC/uni2202
+/uni2202 = /uni2202
+/uni2202+ /uni2202
+/uni2202
+/uni2202
+/uni2202
+SU MS S(, ,; )
+UM,
+Similar to the last case, it can be directly shown that =/uni03BC
+/uni2202
+/uni22020S , since
+P
+P/uni2211/uni2211/uni03BC/uni03BC /uni03B5/uni03BC
+/uni2202
+/uni2202= −
+− − −
+−−
+S
+U
+M
+M()i
+M
+i
+M
+i
+P
+P /uni2211/uni03BC/uni03BC /uni03B5/uni03BC
+/uni2202
+/uni2202= −
+− + −−
+SM
+UT
+T1
+i
+M
+i
+PP
+/uni03BC
+/uni2202
+/uni2202=− +=S
+TT 0
+We are finally left with
+P
+PP P/uni2211/uni03BC/uni03BC
+/uni03BC
+/uni03BC
+/uni03BC
+/uni2202
+/uni2202 = /uni2202
+/uni2202= −
+− = −
+−
+SU M
+P
+S
+U
+M
+U
+(, ,, )
+UM i
+M
+,
+P
+/uni03BC/uni21D2/uni2202
+/uni2202=−S
+TUM,
+We next define the third intensive variable /uni0302p (‘optical pressure’) through
+/uni2202
+/uni2202= /uni0302S
+M
+p
+T
+(14)
+In essence, the variable M plays the role of volume in conventional 
+thermodynamics. As indicated in the text, any expansion in the number of modes 
+M should be carried out in a way that leaves the structure of the system the same, 
+that is, the profile of the density of states remains invariant (see Supplementary 
+Fig. 5). To obtain the term ∂S/∂M, we first define a density of states D(ε) = dM/
+dε, providing the number of modes D(ε)dε per unit interval dε. Hence, the total 
+number of modes in the original system is given by 
+/uni222B/uni03B5/uni03B5=DM() d 0. We now 
+change in a self-similar manner the number of modes in this system in a way 
+that preserves the profile of the density of states. In this case, the new density of 
+states ∼ /uni03B5D ()  can be obtained simply by: ∼ /uni03B5/uni03B5=D VD() () , where V is a scale factor 
+indicating the fractional change in ‘volume’ or the number of modes. From 
+equation (8), we can rewrite the expressions for PU,  and S as follows
+/uni222B/uni03B5
+/uni03B5/uni03BC/uni03B5/uni03B5= +U T VD () d
+P /uni222B/uni03B5/uni03BC/uni03B5/uni03B5=− +
+T VD () d
+
+
+
+
+
+/uni222B/uni03B5/uni03BC/uni03B5/uni03B5=− +S T VDIn () d
+The first equation of state equation (11) leads to:
+P /uni222B/uni03BC/uni03B5/uni03B5−= ==UT VD VM TM T() d 0
+If we rewrite this equation as P/uni03BC=− /uni2215UV MT() 0  and substitute into the 
+expression for entropy, we get:
+P
+
+
+
+
+
+
+
+
+
+/uni222B/uni03B5
+/uni03B5/uni03B5=
+−− −
+S T
+UV MT
+VDIn
+()
+() d1
+0
+Upon differentiating with respect to V one finds:
+P
+P
+/uni2202
+/uni2202 = /uni2202
+/uni2202+ /uni2202
+/uni2202
+/uni2202
+/uni2202
+SU VT
+V
+S
+V
+S
+T
+T
+V
+(, ,; )
+U,
+since /uni2202/uni2215/uni2202=ST 0 (as in the case of equation (12). From here one finds that:
+P
+/uni2202
+/uni2202= /uni0302=−S
+V
+p
+T
+S
+V M
+U,
+0
+By setting the arbitrary reference point M0 to be 1, hence allowing V → M, we 
+then obtain
+P
+/uni2202
+/uni2202= /uni0302=−S
+M
+p
+T
+S
+M 1 (15)
+U,
+Euler equation and second equation of state. The extensive nature of entropy 
+enables us to write:
+PP/uni03BB/uni03BB/uni03BB/uni03BB=SU MS UM(, ,) (, ,)
+Differentiation on both sides of this last relation with respect to λ yields an 
+expression for S in terms of all the variables involved in the multimoded system, 
+better known as the Euler equation:
+P PP/uni03BB
+/uni03BB
+/uni03BB
+/uni03BB
+/uni03BB
+/uni03BB
+/uni2202…
+/uni2202+ /uni2202…
+/uni2202+ /uni2202…
+/uni2202=SU
+U U SU
+M M SU SU M(, )
+()
+(, )
+()
+(, )
+() (, ,)
+NATUre PHOTONiCs | www.nature.com/ naturephotonics
+
+
+--- PAGE 10 ---
+ArticlesNaTurE PHoToNICs
+P/uni03BC+ /uni0302−=U
+T
+p
+T M T S (16)
+where in deriving equation (16), we used equations (12)–(14). The Euler  
+equation can also be consistently obtained from equation (11) and  
+equation (15). The extensivity of entropy with respect to U, M and P is also 
+apparent from equation (16).
+Direction of energy flow between two multimoded systems in thermal 
+contact. When two systems, both having initially reached thermal equilibrium 
+independently, are allowed to exchange energy but not power (in a canonical-like 
+ensemble), the second law of thermodynamics demands that the total entropy 
+ST = S1 + S2, should never decrease, that is, dST = dS1 + dS2 ≥ 0. Since, the power and 
+volume associated with each subsystem is constant, the change in entropy depends 
+only on energy exchange, =SUd dT
+1 . Hence
+=+ /uni2265S T U T Ud 1 d 1 d0T
+1
+1
+2
+2
+Since the total internal energy is conserved (UT = U1 + U2 and dUT = 0), 
+dU1 = −dU2. Therefore
+
+
+
+
+
+−/uni2265TT U11 d0
+12
+1
+The last expression implies that the energy flows towards the first subsystem 
+(dU1 > 0) only when −>−−TT() 01
+1
+2
+1 . In other words, if the temperatures of the two 
+subsystems have the same sign, energy flows from the subsystem with a higher 
+temperature to the one with the lower temperature; if the temperatures have a 
+different sign, energy flows from the subsystem with a negative temperature to 
+the subsystem with a positive temperature. The latter unconventional behaviour is 
+depicted in Fig. 2a in the main text.
+Direction of power and energy flow between two multimoded systems in 
+diffusive contact. When two systems, which have initially reached thermal 
+equilibrium independently, are allowed to exchange both energy and power (as  
+in a grand canonical-like ensemble), the second law of thermodynamics now 
+demands that
+PP
+/uni03BC/uni03BC
+=+ −− /uni2265S T U T U TTd 1 d 1 dd d0T
+1
+1
+2
+2
+1
+1
+1
+2
+2
+2
+Because of the two conservation laws: PP=− =−UUd d, dd12 12 . Thus
+P
+
+
+
+
+
+
+
+
+
+
+
+
+/uni03BC/uni03BC
+−+ −/uni2265TT U TT
+11 dd 0
+12
+1
+2
+2
+1
+1
+1
+As before, energy flows from a hotter system to a colder system. If the 
+temperature is common to both subsystems (T1 = T2), power will always flow 
+from the subsystem with a higher chemical potential to that with a lower chemical 
+potential, if the temperature is positive, and vice versa if it is negative, always in 
+such a way that P/uni03BC/uni03BC−> −T() d021
+1
+1 . Once equilibrium is reached and the chemical 
+potentials reach the same value, exchange of power ceases.
+Graphical way of predicting the final temperature of canonical-like ensembles 
+consisting of several subsystems. Given a certain level of optical power P, the 
+U(T) relation of any subsystem (associated with a set of propagation eigenvalues εi)  
+can be obtained individually, as done in the microcanonical ensemble described 
+earlier in the Methods. Consider a canonical system consisting of two subsystems 
+A and B, each having its own U(T) relation, U
+A(TA) and UB(TB). Since in a canonical 
+ensemble, at equilibrium, all of the subsystems reach the same temperature 
+through energy exchange, while the total energy of the combined system 
+U0 = UA + UB is conserved, we have:
+=−UT UU T() ()A0 B
+From here, the common equilibrium temperature T of the subsystems can 
+be graphically obtained through finding the intersection of the curve UA(T) with 
+(U0 − UB(T)). Supplementary Fig. 6 illustrates this graphical technique, as used to 
+predict the final temperature associated with simulations in Figs. 2 and 3.
+Isentropic invariants. During an adiabatic process, the mode occupancies |ci|2 
+remain the same, making it isentropic since =/uni2211/uni2223/uni2223S cIn i
+2. Meanwhile, during 
+this same process, the eigenenergies εi are expected to change through a common 
+proportionality factor and so does the internal energy U. Consequently, the 
+temperature and chemical potential are expected to adiabatically change as well. 
+If initially, the system is at equilibrium, the RJ distribution requires |c
+i|2 = −T0/
+(εi + μ0), where T0 and μ0 represent the initial temperature and chemical potential, 
+respectively. We now assume that during the isentropic process, εi → λεi, T0 → T1 
+and μ0 → μ1, in a way that the RJ distribution is respected, that is, |ci|2 = −T1/
+(λεi + μ1). Since the mode occupancies |ci|2 are invariant during the process, we find 
+that
+/uni03B5/uni03BC/uni03BB/uni03B5/uni03BC
++= +TT TT i,f or allp ossibleii
+0
+0
+01
+1
+1
+If we write μ/T = α, then for two different arbitrary eigenstates, i = k, m, we 
+obtain
+
+
+
+
+
+/uni03B5/uni03BB/uni03B1−= /uni0394TT
+1
+k
+01
+
+
+
+
+
+/uni03B5/uni03BB/uni03B1−= /uni0394TT
+1
+m
+01
+where Δα = α1 − α0. If we assume that Δα ≠ 0, the above equations imply that for 
+any k and m, εk = εm, which is by itself a contradiction. The only way to avoid this 
+contradiction is to set Δα = 0, which shows that during an isentropic process 
+/uni03BC=T/c onstant
+For Δα = 0, the above equations suggest that T1 = λT0 and μ1 = λμ0. In addition, 
+since
+/uni2211/uni03BB/uni03B5/uni03BB=− /uni2223/uni2223=Uc U
+i
+M
+ii1
+2
+0
+we find that =U T/c onstant
+Terminology. Throughout this paper, we loosely use the term ‘canonical-like 
+ensemble’ to describe two different subsystems capable of exchanging internal 
+energy U but no optical power P through a diathermic wall. This does not 
+necessarily mean that the subsystem is placed in contact with a thermal bath at 
+constant temperature. Meanwhile, we use the term ‘grand canonical-like ensemble’ 
+to refer to the case where the two subsystems can also in addition exchange optical 
+power via a diathermic permeable wall.
+Simulations. Due to the chaotic nature of nonlinear interactions, the modal 
+occupancies are fluctuating. Given that thermodynamics deals with the averaged 
+values for these occupancies, it is important to describe how these averages are 
+obtained in carrying out numerical simulations. In general, the averaging process 
+can be conducted over ensembles or over the propagation distance (or time). Both 
+approaches are expected to be in agreement as long as the system is ergodic. A 
+combination of these two schemes can also be employed to reduce the computation 
+time. In all the simulations carried out in this paper, we used a window size of ~100 
+units of normalized propagation distance (or time) to track the evolution of S, and 
+equilibrium is determined once the entropy is maximized. The averaged values of 
+modal occupancies at equilibrium are then determined by considering the last 20% 
+of the data. In contrast, one can also carry out ensemble averaging by conducting a 
+number of simulations with random initial phases while exciting the same modal 
+group (that also happens to preserve the values of the extensive variables U and 
+P).  
+We would like to mention that at equilibrium, the intensive parameters T and μ 
+are universally determined only by the system’s three invariants 
+P, M and U (or E 
+when considering cavities), regardless of the specific modal groups initially excited.
+In Fig. 1a,b, we used a chaotic Pullen–Edmonds potential with a refractive 
+index profile /uni0394=− ++ /uni2215n xy nX YX YR(, )[ 1( )]0
+222 2
+0
+2  truncated at the cladding 
+index n(X, Y) = nclad = 1.446, where the core radius is R0 = 25 μm, the maximum 
+core index is n0 = 1.46 and the relative index difference is Δ = 0.01. The simulation 
+is conducted by solving 20 ensembles associated with the (two + one)-dimensional 
+scalar nonlinear Schrödinger equation (see Supplementary Information) with a 
+Kerr nonlinear coefficient n
+2 = 3.2 × 10−20 m2 W−1. In contrast, the evolution of the 
+optical field in the waveguide lattices discussed throughout the paper is governed 
+by a discrete nonlinear Schrödinger equation (see Supplementary Information). In 
+Fig. 1c,d, the Lieb lattice has normalized coupling coefficients κ
+x = 2, κy = 1 with no 
+detuning between sites and no cross-coupling along the diagonal. In  
+Fig. 1e,f, the coupled resonator optical waveguide system is a 10 × 10 × 10 
+structure with a cubic unit cell. All couplings along the edges are κ
+1 = 1 and along 
+the diagonals of each face are /uni03BA=. 00 32 . In this temporal case, the equilibrium 
+modal occupancies follow instead the slightly modified RJ distribution |ci|2 = T/
+(εi − μ) to be consistent with the thermodynamic driving forces mentioned earlier. 
+In Fig. 2, the coupling between all adjacent sites is κ1 = 1 and on the diagonal it 
+is /uni03BA=. 00 32 . When the two lattices are brought together, the combined system 
+retains the same geometric structure. In this case, the normalized nonlinear 
+coefficient was γ = 0.1 and the normalized propagation distance is scaled in units 
+of 10
+4 coupling lengths. The data presented correspond to an ensemble average 
+over 30 samples. In Fig. 3, the values of coupling strengths indicated in the inset 
+are /uni03BA/uni03BA /uni03BA/uni03BA=. /uni2215= =/uni2215=.05 45 ,1 ,4 5, 00 312 34  and five ensembles were used in 
+the averaging process. Here, the normalized propagation distance is scaled in units 
+NATUre PHOTONiCs | www.nature.com/ naturephotonics
+
+
+--- PAGE 11 ---
+Articles NaTurE PHoToNICs
+of 105 coupling lengths. The coupling values used in Fig. 4 are κ1 = 1.5 and κ2 = 1. 
+The plotted data correspond to an ensemble average over 20 samples. The distance 
+axes are scaled in units of 104 coupling lengths. In all of our simulations associated 
+with discrete systems, the normalized power per mode P/uni2215M()  is kept ~0.1 so as to 
+allow the systems to evolve in a quasi-linear fashion.
+Finally, the lattice subsystems in Fig. 5 are shown in one dimension to illustrate 
+the concept, while in actual simulations we used a two-dimensional 10 × 20 square/
+rectangular structure for each lattice, with no diagonal-couplings. The hot and 
+cold arrays have κ
+x = κy = 1, while the coupling strengths in the compression and 
+expansion array are /uni03BA/uni03BA/uni03BB=/uni2215(, )( 1, 54 )xy  where the coupling factor λ varies as 
+2 → 0.25 during expansion and vice versa during compression. The optical power 
+in the left, middle and right arrays are P = 27, 21 and 7.6, respectively. The data 
+points 1−5 indicated by green dots were obtained when the array in the middle 
+was detached from either of the two sublattices on the sides (see Supplementary 
+Fig. 7). The dashed vertical lines in Fig. 5c represent the ideal isentropic processes. 
+The upper and lower dashed curves were obtained by finding the T−S curve of the 
+array in the middle when λ was set equal to 2 and 0.25, respectively.
+Data availability
+The data that support the findings of this study are available from the 
+corresponding author upon reasonable request.
+r eferences
+ 50. Kikuchi, R. & Soffer, B. H. Maximum entropy image restoration. I.  
+The entropy expression. J. Opt. Soc. Am. 67, 1656–1665 (1977).
+NATUre PHOTONiCs | www.nature.com/ naturephotonics
