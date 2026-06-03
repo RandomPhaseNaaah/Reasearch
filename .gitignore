@@ -11,7 +11,6 @@ cache/
 
 # Large/local reference PDFs
 *.pdf
-docs/references/textbooks/*.pdf
 
 # OS/editor noise
 Thumbs.db
